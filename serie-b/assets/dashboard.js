@@ -1,4 +1,4 @@
-import{M as Wi}from"./shared-2g3epgqp.js";import"./shared-tczrk46v.js";/*!
+import{Ja as Wi}from"./shared-4kaq9331.js";import"./shared-nydw0ayn.js";/*!
  * @kurkle/color v0.3.4
  * https://github.com/kurkle/color#readme
  * (c) 2024 Jukka Kurkela
