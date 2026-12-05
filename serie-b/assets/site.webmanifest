@@ -4,9 +4,14 @@
   "lang": "pt-BR",
   "start_url": "/serie-b/",
   "display": "browser",
-  "theme_color": "#0b1220",
-  "background_color": "#0b1220",
+  "theme_color": "#0c0c0c",
+  "background_color": "#0c0c0c",
   "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
     {
       "src": "favicon.png",
       "sizes": "64x64",
@@ -15,6 +20,11 @@
     {
       "src": "apple-touch-icon.png",
       "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "info-brasileirao-icon.png",
+      "sizes": "512x512",
       "type": "image/png"
     }
   ]
