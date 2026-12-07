@@ -1,0 +1,31 @@
+{
+  "name": "Info Brasileirão",
+  "short_name": "Info Brasileirão",
+  "lang": "pt-BR",
+  "start_url": "/2017/",
+  "display": "browser",
+  "theme_color": "#0c0c0c",
+  "background_color": "#0c0c0c",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "info-brasileirao-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
