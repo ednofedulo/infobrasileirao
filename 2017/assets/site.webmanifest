@@ -4,8 +4,8 @@
   "lang": "pt-BR",
   "start_url": "/2017/",
   "display": "browser",
-  "theme_color": "#0c0c0c",
-  "background_color": "#0c0c0c",
+  "theme_color": "#d9dadf",
+  "background_color": "#d9dadf",
   "icons": [
     {
       "src": "favicon.svg",
