@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <base href="../" />
+    <meta name="theme-color" content="#d9dadf" />
+    <script>
+      (() => {
+        const root = document.documentElement;
+        root.classList.remove("no-js");
+        try {
+          if (localStorage.getItem("theme") === "dark") {
+            root.dataset.theme = "dark";
+            document
+              .querySelector('meta[name="theme-color"]')
+              ?.setAttribute("content", "#0c0c0c");
+          }
+        } catch {}
+        if (matchMedia("(max-width: 900px)").matches) {
+          root.dataset.menuCollapsed = "true";
+        }
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" href="assets/google-sans-flex-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/google-sans-code-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" fetchpriority="high" href="assets/styles.css?v=cea9806c947c" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="description" content="Todos os 68 clubes da Série A e Série B em ordem alfabética com dashboards históricas completas." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Info Brasileirão" />
+    <meta property="og:title" content="Histórico Geral do Brasileirão (2003–2026) | Info Brasileirão" />
+    <meta property="og:description" content="Todos os 68 clubes da Série A e Série B em ordem alfabética com dashboards históricas completas." />
+    <meta property="og:url" content="https://infobrasileirao.com.br/historico/" />
+    <meta property="og:image" content="https://infobrasileirao.com.br/assets/social-preview-527fdaf188c2.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Info Brasileirão, Série A 2026" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Histórico Geral do Brasileirão (2003–2026) | Info Brasileirão" />
+    <meta name="twitter:description" content="Todos os 68 clubes da Série A e Série B em ordem alfabética com dashboards históricas completas." />
+    <meta name="twitter:image" content="https://infobrasileirao.com.br/assets/social-preview-527fdaf188c2.png" />
+    <meta name="twitter:image:alt" content="Info Brasileirão, Série A 2026" />
+    <title>Histórico Geral do Brasileirão (2003–2026) | Info Brasileirão</title>
+    <link rel="canonical" href="https://infobrasileirao.com.br/historico/" />
+    <link rel="icon" href="favicon.ico?v=ccebcc66196c" sizes="any" />
+    <link rel="icon" href="assets/favicon.svg?v=ccebcc66196c" type="image/svg+xml" />
+    <link rel="icon" href="assets/favicon.png?v=ccebcc66196c" type="image/png" sizes="64x64" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=ccebcc66196c" sizes="180x180" />
+    <link rel="manifest" href="assets/site.webmanifest" />
+    <script type="module" fetchpriority="low" src="assets/navigation.js?v=6efc44d88820"></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://infobrasileirao.com.br/historico/#webpage","url":"https://infobrasileirao.com.br/historico/","name":"Histórico Geral do Brasileirão (2003–2026) | Info Brasileirão","description":"Todos os 68 clubes da Série A e Série B em ordem alfabética com dashboards históricas completas.","inLanguage":"pt-BR","dateModified":"2026-12-03T08:20:02.413Z","isPartOf":{"@id":"https://infobrasileirao.com.br/#website"},"breadcrumb":{"@id":"https://infobrasileirao.com.br/historico/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://infobrasileirao.com.br/historico/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://infobrasileirao.com.br/"},{"@type":"ListItem","position":2,"name":"Histórico Geral","item":"https://infobrasileirao.com.br/historico/"}]}]}</script>
+  </head>
+  <body class="app-body">
+    <a class="skip-link" href="historico/#conteudo-principal">Pular para o conteúdo</a>
+    <div class="app-layout">
+      <ui-dialog data-navigation-dialog>
+  <ui-dialog-trigger><button class="menu-toggle" type="button" data-menu-toggle aria-controls="primary-navigation" aria-expanded="false" aria-label="Expandir menu" title="Expandir menu"><span class="menu-toggle-lines" aria-hidden="true"><i></i><i></i><i></i></span></button></ui-dialog-trigger>
+  <ui-dialog-backdrop class="navigation-backdrop" hidden></ui-dialog-backdrop>
+  <ui-dialog-content class="navigation-panel" initial-focus='a[aria-current="page"]' hidden>
+    <ui-dialog-title class="visually-hidden">Seções principais</ui-dialog-title>
+    <ui-dialog-close><button class="navigation-close" type="button" aria-label="Fechar menu">×</button></ui-dialog-close>
+  </ui-dialog-content>
+  </ui-dialog>
+  <div class="mobile-masthead"><a href="./">Info Brasileirão<small>Histórico · 2003–2026</small></a></div>
+  <nav class="section-nav" id="primary-navigation" data-primary-navigation aria-label="Seções principais">
+    <div class="nav-inner">
+      <a class="nav-brand" href="./" title="Página inicial"><img class="nav-brand-mark" src="assets/favicon.svg?v=ccebcc66196c" alt="" width="40" height="40" aria-hidden="true" /><span><strong>Info Brasileirão</strong><small>Histórico · 2003–2026</small></span></a>
+      <div class="nav-links"><a class="nav-link active" href="historico/" aria-current="page"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></svg></span><span class="nav-label-full">Clubes</span><span class="nav-label-compact">Clubes</span></a><a class="nav-link " href="historico/comparativo/"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 16V4m0 0-4 4m4-4 4 4M17 8v12m0 0 4-4m-4 4-4-4" /></svg></span><span class="nav-label-full">Comparativo</span><span class="nav-label-compact">Comparar</span></a><a class="nav-link " href="serie-a/"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16M9 5v14" /></svg></span><span class="nav-label-full">Série A</span><span class="nav-label-compact">Série A</span></a><a class="nav-link " href="serie-b/classificacao/geral/"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16M9 5v14" /></svg></span><span class="nav-label-full">Série B</span><span class="nav-label-compact">Série B</span></a></div>
+      <ui-toggle class="theme-toggle-root" data-theme-toggle><button class="theme-toggle" type="button" aria-label="Modo escuro" title="Mudar para modo escuro"><ui-toggle-icon class="theme-toggle-icon" aria-hidden="true"><svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" /></svg><svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" /></svg></ui-toggle-icon></button></ui-toggle>
+    </div>
+  </nav>
+      <div class="app-content">
+        <main class="shell main-content static-main" id="conteudo-principal" tabindex="-1">
+          <section class="section-block history-section" id="historico" data-history-directory>
+    <div class="section-heading history-directory-header">
+      <div><h1>Histórico Geral</h1></div>
+      <ui-toggle-group class="club-chart-mode history-division-filter" data-division-filter default-value="all" deselectable="false" aria-label="Filtrar clubes por divisão">
+        <ui-toggle value="all"><button type="button" class="club-chart-mode-option" aria-pressed="true">Todos (68)</button></ui-toggle>
+        <ui-toggle value="serie-a"><button type="button" class="club-chart-mode-option" aria-pressed="false">Série A (47)</button></ui-toggle>
+        <ui-toggle value="serie-b"><button type="button" class="club-chart-mode-option" aria-pressed="false">Apenas Série B (21)</button></ui-toggle>
+      </ui-toggle-group>
+    </div>
+    <nav class="history-letter-nav" aria-label="Índice alfabético de clubes"><a href="historico/#letra-A">A</a><a href="historico/#letra-B">B</a><a href="historico/#letra-C">C</a><a href="historico/#letra-F">F</a><a href="historico/#letra-G">G</a><a href="historico/#letra-I">I</a><a href="historico/#letra-J">J</a><a href="historico/#letra-L">L</a><a href="historico/#letra-M">M</a><a href="historico/#letra-N">N</a><a href="historico/#letra-O">O</a><a href="historico/#letra-P">P</a><a href="historico/#letra-R">R</a><a href="historico/#letra-S">S</a><a href="historico/#letra-T">T</a><a href="historico/#letra-V">V</a></nav>
+    <div class="history-letter-groups" data-letter-groups><div class="history-letter-group" id="letra-A" data-letter-group>
+        <h2 class="history-letter-heading">A</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/abc/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/20042-a5ee4e0c2459.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>ABC</strong>
+                <span class="history-club-uf">RN</span>
+                
+              </span>
+              <small>Série B · 1 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/amazonas/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/64052-4d9ca36b494f.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Amazonas</strong>
+                <span class="history-club-uf">AM</span>
+                
+              </span>
+              <small>Série B · 2 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/america-mg/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/59897-2ec8962dbcbb.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>América-MG</strong>
+                <span class="history-club-uf">MG</span>
+                
+              </span>
+              <small>Série A · 6 ed. · 235 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/america-rn/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20030-3fa42b1c8e5c.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>América-RN</strong>
+                <span class="history-club-uf">RN</span>
+                
+              </span>
+              <small>Série A · 1 ed. · 17 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/athletic-club/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/59896-3bdc411763a6.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Athletic Club</strong>
+                <span class="history-club-uf">MG</span>
+                
+              </span>
+              <small>Série B · 2 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/athletico-paranaense/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20052-d0d7021af895.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Athletico Paranaense</strong>
+                <span class="history-club-uf">PR</span>
+                
+              </span>
+              <small>Série A · 22 ed. · 1.216 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/atletico-goianiense/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/62261-ca995178db19.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Atlético Goianiense</strong>
+                <span class="history-club-uf">GO</span>
+                
+              </span>
+              <small>Série A · 8 ed. · 325 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/atletico-mineiro/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/62194-cbdcd5a2fe27.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Atlético Mineiro</strong>
+                <span class="history-club-uf">MG</span>
+                <span class="history-club-titles" aria-label="1 título na Série A"><svg class="trophy-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Zm0 2H5a3 3 0 0 0 3 4m8-4h3a3 3 0 0 1-3 4m-4 3v4m-3.5 4h7M10 17h4l.5 3h-5l.5-3Z" /></svg>1</span>
+              </span>
+              <small>Série A · 23 ed. · 1.327 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/avai/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20058-497aebafe06d.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Avaí</strong>
+                <span class="history-club-uf">SC</span>
+                
+              </span>
+              <small>Série A · 7 ed. · 271 pts</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-B" data-letter-group>
+        <h2 class="history-letter-heading">B</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/bahia/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/61377-fd662daeaa4b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Bahia</strong>
+                <span class="history-club-uf">BA</span>
+                
+              </span>
+              <small>Série A · 14 ed. · 675 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/boa-esporte/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/21926-472a80cf5e4f.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Boa Esporte</strong>
+                <span class="history-club-uf">MG</span>
+                
+              </span>
+              <small>Série B · 1 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/botafogo/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/60175-8cc6d3d6a881.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Botafogo</strong>
+                <span class="history-club-uf">RJ</span>
+                <span class="history-club-titles" aria-label="1 título na Série A"><svg class="trophy-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Zm0 2H5a3 3 0 0 0 3 4m8-4h3a3 3 0 0 1-3 4m-4 3v4m-3.5 4h7M10 17h4l.5 3h-5l.5-3Z" /></svg>1</span>
+              </span>
+              <small>Série A · 21 ed. · 1.116 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/botafogo-sp/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/56654-5bad1e602c8b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Botafogo-SP</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série B · 6 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/brasil-de-pelotas/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/20090-717430bad0a3.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Brasil de Pelotas</strong>
+                <span class="history-club-uf">RS</span>
+                
+              </span>
+              <small>Série B · 4 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/brasiliense/" data-club-division="serie-a">
+            <span class="history-club-crest" style="--team-color:#f2c200;--team-foreground:#12233f" aria-hidden="true">BSE</span>
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Brasiliense</strong>
+                <span class="history-club-uf">DF</span>
+                
+              </span>
+              <small>Série A · 1 ed. · 42 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/brusque/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/20233-c7cbf4903710.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Brusque</strong>
+                <span class="history-club-uf">SC</span>
+                
+              </span>
+              <small>Série B · 3 ed.</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-C" data-letter-group>
+        <h2 class="history-letter-heading">C</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/ceara/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20031-ad80e5cffd79.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Ceará</strong>
+                <span class="history-club-uf">CE</span>
+                
+              </span>
+              <small>Série A · 8 ed. · 351 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/chapecoense/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20086-062a34426fff.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Chapecoense</strong>
+                <span class="history-club-uf">SC</span>
+                
+              </span>
+              <small>Série A · 8 ed. · 312 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/confianca/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/20067-1d9c78850001.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Confiança</strong>
+                <span class="history-club-uf">SE</span>
+                
+              </span>
+              <small>Série B · 2 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/corinthians/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20001-99bb55e08a4d.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Corinthians</strong>
+                <span class="history-club-uf">SP</span>
+                <span class="history-club-titles" aria-label="4 títulos na Série A"><svg class="trophy-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Zm0 2H5a3 3 0 0 0 3 4m8-4h3a3 3 0 0 1-3 4m-4 3v4m-3.5 4h7M10 17h4l.5 3h-5l.5-3Z" /></svg>4</span>
+              </span>
+              <small>Série A · 23 ed. · 1.357 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/coritiba/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/61590-4cb95ebdcf26.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Coritiba</strong>
+                <span class="history-club-uf">PR</span>
+                
+              </span>
+              <small>Série A · 16 ed. · 765 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/crb/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/20032-a9d9d318de18.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>CRB</strong>
+                <span class="history-club-uf">AL</span>
+                
+              </span>
+              <small>Série B · 9 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/criciuma/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20019-926f73b149e0.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Criciúma</strong>
+                <span class="history-club-uf">SC</span>
+                
+              </span>
+              <small>Série A · 5 ed. · 226 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/cruzeiro/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/59849-c188d6ba44a0.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Cruzeiro</strong>
+                <span class="history-club-uf">MG</span>
+                <span class="history-club-titles" aria-label="3 títulos na Série A"><svg class="trophy-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Zm0 2H5a3 3 0 0 0 3 4m8-4h3a3 3 0 0 1-3 4m-4 3v4m-3.5 4h7M10 17h4l.5 3h-5l.5-3Z" /></svg>3</span>
+              </span>
+              <small>Série A · 21 ed. · 1.271 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/csa/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20045-c4cb1248d007.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>CSA</strong>
+                <span class="history-club-uf">AL</span>
+                
+              </span>
+              <small>Série A · 1 ed. · 32 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/cuiaba/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20800-cd6b038b1de6.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Cuiabá</strong>
+                <span class="history-club-uf">MT</span>
+                
+              </span>
+              <small>Série A · 4 ed. · 169 pts</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-F" data-letter-group>
+        <h2 class="history-letter-heading">F</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/ferroviaria/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/20038-d5d843cf33ef.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Ferroviária</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série B · 1 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/figueirense/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/53853-78431e58c360.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Figueirense</strong>
+                <span class="history-club-uf">SC</span>
+                
+              </span>
+              <small>Série A · 11 ed. · 550 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/flamengo/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20016-d73606c55f6b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Flamengo</strong>
+                <span class="history-club-uf">RJ</span>
+                <span class="history-club-titles" aria-label="5 títulos na Série A"><svg class="trophy-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Zm0 2H5a3 3 0 0 0 3 4m8-4h3a3 3 0 0 1-3 4m-4 3v4m-3.5 4h7M10 17h4l.5 3h-5l.5-3Z" /></svg>5</span>
+              </span>
+              <small>Série A · 24 ed. · 1.510 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/fluminense/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20014-47dc24297536.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Fluminense</strong>
+                <span class="history-club-uf">RJ</span>
+                <span class="history-club-titles" aria-label="2 títulos na Série A"><svg class="trophy-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Zm0 2H5a3 3 0 0 0 3 4m8-4h3a3 3 0 0 1-3 4m-4 3v4m-3.5 4h7M10 17h4l.5 3h-5l.5-3Z" /></svg>2</span>
+              </span>
+              <small>Série A · 24 ed. · 1.352 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/fortaleza/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/63238-da99dd316855.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Fortaleza</strong>
+                <span class="history-club-uf">CE</span>
+                
+              </span>
+              <small>Série A · 10 ed. · 514 pts</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-G" data-letter-group>
+        <h2 class="history-letter-heading">G</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/goias/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20028-8b14a681d957.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Goiás</strong>
+                <span class="history-club-uf">GO</span>
+                
+              </span>
+              <small>Série A · 15 ed. · 769 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/gremio/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20013-bb89417d7aed.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Grêmio</strong>
+                <span class="history-club-uf">RS</span>
+                
+              </span>
+              <small>Série A · 22 ed. · 1.271 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/gremio-barueri/" data-club-division="serie-a">
+            <span class="history-club-crest" style="--team-color:#242424;--team-foreground:#ffffff" aria-hidden="true">BAR</span>
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Grêmio Barueri</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série A · 1 ed. · 49 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/gremio-prudente/" data-club-division="serie-a">
+            <span class="history-club-crest" style="--team-color:#242424;--team-foreground:#ffffff" aria-hidden="true">PRU</span>
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Grêmio Prudente</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série A · 1 ed. · 31 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/guarani/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20024-e4637084a9f4.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Guarani</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série A · 3 ed. · 147 pts</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-I" data-letter-group>
+        <h2 class="history-letter-heading">I</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/internacional/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20011-651d37ee59e7.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Internacional</strong>
+                <span class="history-club-uf">RS</span>
+                
+              </span>
+              <small>Série A · 23 ed. · 1.369 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/ipatinga/" data-club-division="serie-a">
+            <span class="history-club-crest" style="--team-color:#242424;--team-foreground:#ffffff" aria-hidden="true">IPA</span>
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Ipatinga</strong>
+                <span class="history-club-uf">MG</span>
+                
+              </span>
+              <small>Série A · 1 ed. · 35 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/ituano/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/20281-7c8097b32cb3.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Ituano</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série B · 3 ed.</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-J" data-letter-group>
+        <h2 class="history-letter-heading">J</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/joinville/" data-club-division="serie-a">
+            <span class="history-club-crest" style="--team-color:#b5121b;--team-foreground:#ffffff" aria-hidden="true">JEC</span>
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Joinville</strong>
+                <span class="history-club-uf">SC</span>
+                
+              </span>
+              <small>Série A · 1 ed. · 31 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/juventude/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20027-979e81db68b3.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Juventude</strong>
+                <span class="history-club-uf">RS</span>
+                
+              </span>
+              <small>Série A · 9 ed. · 411 pts</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-L" data-letter-group>
+        <h2 class="history-letter-heading">L</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/londrina/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/62726-55bd9bf5360a.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Londrina</strong>
+                <span class="history-club-uf">PR</span>
+                
+              </span>
+              <small>Série B · 6 ed.</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-M" data-letter-group>
+        <h2 class="history-letter-heading">M</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/mirassol/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20385-b62077f0847b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Mirassol</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série A · 2 ed. · 111 pts</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-N" data-letter-group>
+        <h2 class="history-letter-heading">N</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/nautico/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20023-c0c154585a3e.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Náutico</strong>
+                <span class="history-club-uf">PE</span>
+                
+              </span>
+              <small>Série A · 5 ed. · 200 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/novorizontino/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/31514-0dbf82e9f513.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Novorizontino</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série B · 5 ed.</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-O" data-letter-group>
+        <h2 class="history-letter-heading">O</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/oeste/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/21853-ea492b9e17b5.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Oeste</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série B · 3 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/operario/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/20106-3e5667cd8477.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Operário</strong>
+                <span class="history-club-uf">PR</span>
+                
+              </span>
+              <small>Série B · 7 ed.</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-P" data-letter-group>
+        <h2 class="history-letter-heading">P</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/palmeiras/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20002-9146750a6ea1.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Palmeiras</strong>
+                <span class="history-club-uf">SP</span>
+                <span class="history-club-titles" aria-label="4 títulos na Série A"><svg class="trophy-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Zm0 2H5a3 3 0 0 0 3 4m8-4h3a3 3 0 0 1-3 4m-4 3v4m-3.5 4h7M10 17h4l.5 3h-5l.5-3Z" /></svg>4</span>
+              </span>
+              <small>Série A · 22 ed. · 1.401 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/parana/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20015-3aee2b995b30.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Paraná</strong>
+                <span class="history-club-uf">PR</span>
+                
+              </span>
+              <small>Série A · 6 ed. · 304 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/paysandu/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20017-965cde566258.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Paysandu</strong>
+                <span class="history-club-uf">PA</span>
+                
+              </span>
+              <small>Série A · 3 ed. · 154 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/ponte-preta/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20037-60f8d72a030d.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Ponte Preta</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série A · 9 ed. · 433 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/portuguesa/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/63521-d1659a03cba8.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Portuguesa</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série A · 3 ed. · 127 pts</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-R" data-letter-group>
+        <h2 class="history-letter-heading">R</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/red-bull-bragantino/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20007-ffec50c3274a.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Red Bull Bragantino</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série A · 7 ed. · 360 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/remo/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20022-fd095892112d.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Remo</strong>
+                <span class="history-club-uf">PA</span>
+                
+              </span>
+              <small>Série A · 1 ed. · 32 pts</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-S" data-letter-group>
+        <h2 class="history-letter-heading">S</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/sampaio-correa/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/20056-89e18b4a9808.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Sampaio Corrêa</strong>
+                <span class="history-club-uf">MA</span>
+                
+              </span>
+              <small>Série B · 5 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/santa-cruz/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20039-e6e3b8d0e750.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Santa Cruz</strong>
+                <span class="history-club-uf">PE</span>
+                
+              </span>
+              <small>Série A · 2 ed. · 59 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/santo-andre/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20121-d83c7f6d5dcc.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Santo André</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série A · 1 ed. · 41 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/santos/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20008-cc0d819fe914.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Santos</strong>
+                <span class="history-club-uf">SP</span>
+                <span class="history-club-titles" aria-label="1 título na Série A"><svg class="trophy-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Zm0 2H5a3 3 0 0 0 3 4m8-4h3a3 3 0 0 1-3 4m-4 3v4m-3.5 4h7M10 17h4l.5 3h-5l.5-3Z" /></svg>1</span>
+              </span>
+              <small>Série A · 23 ed. · 1.340 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/sao-bento/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/20110-d742608e6ca0.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>São Bento</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série B · 2 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/sao-bernardo/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/31790-b77b386393c4.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>São Bernardo</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série B · 1 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/sao-caetano/" data-club-division="serie-a">
+            <span class="history-club-crest" style="--team-color:#1f4e9c;--team-foreground:#ffffff" aria-hidden="true">SCA</span>
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>São Caetano</strong>
+                <span class="history-club-uf">SP</span>
+                
+              </span>
+              <small>Série A · 4 ed. · 212 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/sao-paulo/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20005-7105c0a2548d.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>São Paulo</strong>
+                <span class="history-club-uf">SP</span>
+                <span class="history-club-titles" aria-label="3 títulos na Série A"><svg class="trophy-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Zm0 2H5a3 3 0 0 0 3 4m8-4h3a3 3 0 0 1-3 4m-4 3v4m-3.5 4h7M10 17h4l.5 3h-5l.5-3Z" /></svg>3</span>
+              </span>
+              <small>Série A · 24 ed. · 1.483 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/sport-recife/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20010-0a05acf87bbf.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Sport Recife</strong>
+                <span class="history-club-uf">PE</span>
+                
+              </span>
+              <small>Série A · 12 ed. · 514 pts</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-T" data-letter-group>
+        <h2 class="history-letter-heading">T</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/tombense/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/34027-815a2a20bfbe.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Tombense</strong>
+                <span class="history-club-uf">MG</span>
+                
+              </span>
+              <small>Série B · 2 ed.</small>
+            </span>
+          </a></div>
+      </div><div class="history-letter-group" id="letra-V" data-letter-group>
+        <h2 class="history-letter-heading">V</h2>
+        <div class="history-clubs-grid"><a class="history-club-card" href="historico/vasco-da-gama/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/60646-9d8dd956a14a.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Vasco da Gama</strong>
+                <span class="history-club-uf">RJ</span>
+                
+              </span>
+              <small>Série A · 19 ed. · 958 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/vila-nova/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/20079-3073ba7942ac.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Vila Nova</strong>
+                <span class="history-club-uf">GO</span>
+                
+              </span>
+              <small>Série B · 8 ed.</small>
+            </span>
+          </a><a class="history-club-card" href="historico/vitoria/" data-club-division="serie-a">
+            <img class="history-club-crest team-crest" src="media/crests/20018-ebb769819b7b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Vitória</strong>
+                <span class="history-club-uf">BA</span>
+                
+              </span>
+              <small>Série A · 13 ed. · 604 pts</small>
+            </span>
+          </a><a class="history-club-card" href="historico/volta-redonda/" data-club-division="serie-b">
+            <img class="history-club-crest team-crest" src="media/crests/20065-3bef8165df05.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
+            <span class="history-club-body">
+              <span class="history-club-name-row">
+                <strong>Volta Redonda</strong>
+                <span class="history-club-uf">RJ</span>
+                
+              </span>
+              <small>Série B · 1 ed.</small>
+            </span>
+          </a></div>
+      </div></div>
+  </section>
+        </main>
+        <footer class="site-footer"><div class="shell footer-inner"><a class="footer-brand" href="./"><img src="assets/favicon.svg?v=ccebcc66196c" alt="" width="30" height="30" aria-hidden="true" /><strong>Info Brasileirão</strong></a><small class="site-build">Gerado em <time datetime="2026-12-09T14:14:20.486Z">09/12/2026 às 11:14:20</time> · Brasília</small><a href="historico/#conteudo-principal">Voltar ao topo ↑</a></div><nav class="shell footer-links" aria-label="Links rápidos"><a href="./">Início</a><a href="serie-a/">Série A</a><a href="serie-b/classificacao/geral/">Série B</a><a href="historico/">Histórico Geral</a><a href="historico/comparativo/">Comparativo</a></nav></footer>
+      </div>
+    </div>
+    <script type="module" fetchpriority="low" src="assets/history.js?v=fd76638317db"></script>
+  </body>
+</html>
