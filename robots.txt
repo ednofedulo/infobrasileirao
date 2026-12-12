@@ -20,20 +20,35 @@ Disallow: /2019/serie-b/data/
 Disallow: /2018/data/
 Disallow: /2018/serie-b/data/
 Disallow: /2017/data/
+Disallow: /2017/serie-b/data/
 Disallow: /2016/data/
+Disallow: /2016/serie-b/data/
 Disallow: /2015/data/
+Disallow: /2015/serie-b/data/
 Disallow: /2014/data/
+Disallow: /2014/serie-b/data/
 Disallow: /2013/data/
+Disallow: /2013/serie-b/data/
 Disallow: /2012/data/
+Disallow: /2012/serie-b/data/
 Disallow: /2011/data/
+Disallow: /2011/serie-b/data/
 Disallow: /2010/data/
+Disallow: /2010/serie-b/data/
 Disallow: /2009/data/
+Disallow: /2009/serie-b/data/
 Disallow: /2008/data/
+Disallow: /2008/serie-b/data/
 Disallow: /2007/data/
+Disallow: /2007/serie-b/data/
 Disallow: /2006/data/
+Disallow: /2006/serie-b/data/
 Disallow: /2005/data/
+Disallow: /2005/serie-b/data/
 Disallow: /2004/data/
+Disallow: /2004/serie-b/data/
 Disallow: /2003/data/
+Disallow: /2003/serie-b/data/
 
 # Opt out of AI training, bulk datasets and commercial SEO collection.
 # robots.txt relies on crawler cooperation; enforce blocks at the CDN.

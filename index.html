@@ -24,7 +24,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="preload" href="assets/google-sans-flex-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/google-sans-code-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" fetchpriority="high" href="assets/styles.css?v=3f6fb078e9d0" />
+    <link rel="stylesheet" fetchpriority="high" href="assets/styles.css?v=31a9e4b4ac02" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="description" content="Classificação compacta do top 10 da Série A e Série B 2026 e acesso ao histórico geral de clubes e confrontos do Brasileirão." />
     <meta property="og:type" content="website" />
@@ -49,347 +49,179 @@
     <link rel="icon" href="assets/favicon.png?v=ccebcc66196c" type="image/png" sizes="64x64" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=ccebcc66196c" sizes="180x180" />
     <link rel="manifest" href="assets/site.webmanifest" />
-    <script type="module" fetchpriority="low" src="assets/navigation.js?v=6efc44d88820"></script>
+    <script type="module" fetchpriority="low" src="assets/navigation.js?v=3d04514b3a37"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://infobrasileirao.com.br/#website","url":"https://infobrasileirao.com.br/","name":"Info Brasileirão","inLanguage":"pt-BR","publisher":{"@id":"https://infobrasileirao.com.br/#organization"}},{"@type":"Organization","@id":"https://infobrasileirao.com.br/#organization","name":"Info Brasileirão","url":"https://infobrasileirao.com.br/","logo":"https://infobrasileirao.com.br/assets/apple-touch-icon.png"},{"@type":"CollectionPage","@id":"https://infobrasileirao.com.br/#webpage","url":"https://infobrasileirao.com.br/","name":"Brasileirão 2026: Série A, Série B e Histórico | Info Brasileirão","description":"Classificação compacta do top 10 da Série A e Série B 2026 e acesso ao histórico geral de clubes e confrontos do Brasileirão.","inLanguage":"pt-BR","dateModified":"2026-12-03T08:20:02.413Z","isPartOf":{"@id":"https://infobrasileirao.com.br/#website"}}]}</script>
   </head>
   <body class="app-body">
     <a class="skip-link" href="./#conteudo-principal">Pular para o conteúdo</a>
     <div class="app-layout">
-      <div class="home-theme-corner"><ui-toggle class="theme-toggle-root" data-theme-toggle><button class="theme-toggle" type="button" aria-label="Modo escuro" title="Mudar para modo escuro"><ui-toggle-icon class="theme-toggle-icon" aria-hidden="true"><svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" /></svg><svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" /></svg></ui-toggle-icon></button></ui-toggle></div>
+      
       <div class="app-content">
         <main class="shell main-content static-main" id="conteudo-principal" tabindex="-1">
           <section class="section-block home-hub-section" id="inicio">
-    <header class="home-hero">
-      <div class="home-hero-mark" aria-hidden="true">
-        <img src="assets/favicon.svg?v=ccebcc66196c" alt="" width="44" height="44" />
-      </div>
-      <h1>Info Brasileirão</h1>
-    </header>
+    <div class="home-masthead">
+      <img src="assets/favicon.svg?v=ccebcc66196c" alt="" width="48" height="48">
+      <header><h1>Info Brasileirão</h1></header>
+      <nav aria-label="Nesta página"><a href="#serie-a">Série A</a><a href="#serie-b">Série B</a><a href="#historico">Histórico</a></nav>
+      <ui-toggle class="theme-toggle-root" data-theme-toggle><button class="theme-toggle" type="button" aria-label="Modo escuro" title="Mudar para modo escuro"><ui-toggle-icon class="theme-toggle-icon" aria-hidden="true"><svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" /></svg><svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" /></svg></ui-toggle-icon></button></ui-toggle>
+    </div>
     <div class="home-series-grid">
-      <article class="home-series-card">
+      <article class="home-series-card" id="serie-a">
     <div class="home-series-card-head">
+      <div><h2>Série A</h2><small>2026 · Final</small></div>
       <div>
-        <h2><a class="home-card-link" href="serie-a/">Série A</a></h2>
-      </div>
-      <div class="home-series-card-meta">
-        <span class="home-card-pill">2026 · Final</span>
-        <span class="home-card-arrow" aria-hidden="true">→</span>
+        <a href="serie-a/" aria-label="Classificação da Série A">Classificação →</a>
       </div>
     </div>
-    <div class="home-compact-table-wrap">
-      <table class="home-compact-table" aria-label="Top 10 da Série A 2026">
-        <thead>
-          <tr>
-            <th scope="col" aria-label="Posição">#</th>
-            <th scope="col">Clube</th>
-            <th scope="col"><abbr title="Jogos">J</abbr></th>
-            <th scope="col"><abbr title="Vitórias">V</abbr></th>
-            <th scope="col"><abbr title="Saldo de gols">SG</abbr></th>
-            <th scope="col"><abbr title="Pontos">PTS</abbr></th>
-          </tr>
-        </thead>
-        <tbody><tr class="home-compact-row zone-libertadores">
-        <td class="home-compact-pos">1</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20016-d73606c55f6b.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
-            <span>Flamengo</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">24</td>
-        <td class="home-compact-stat">+43</td>
-        <td class="home-compact-pts"><strong>82</strong></td>
-      </tr><tr class="home-compact-row zone-libertadores">
-        <td class="home-compact-pos">2</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20002-9146750a6ea1.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
-            <span>Palmeiras</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">21</td>
-        <td class="home-compact-stat">+35</td>
-        <td class="home-compact-pts"><strong>75</strong></td>
-      </tr><tr class="home-compact-row zone-libertadores">
-        <td class="home-compact-pos">3</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/59849-c188d6ba44a0.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
-            <span>Cruzeiro</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">22</td>
-        <td class="home-compact-stat">+11</td>
-        <td class="home-compact-pts"><strong>72</strong></td>
-      </tr><tr class="home-compact-row zone-libertadores">
-        <td class="home-compact-pos">4</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20014-47dc24297536.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
-            <span>Fluminense</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">18</td>
-        <td class="home-compact-stat">+13</td>
-        <td class="home-compact-pts"><strong>63</strong></td>
-      </tr><tr class="home-compact-row zone-libertadores">
-        <td class="home-compact-pos">5</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/61377-fd662daeaa4b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
-            <span>Bahia</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">16</td>
-        <td class="home-compact-stat">+6</td>
-        <td class="home-compact-pts"><strong>60</strong></td>
-      </tr><tr class="home-compact-row zone-pre-libertadores">
-        <td class="home-compact-pos">6</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20052-d0d7021af895.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
-            <span>Athletico Paranaense</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">16</td>
-        <td class="home-compact-stat">+6</td>
-        <td class="home-compact-pts"><strong>58</strong></td>
-      </tr><tr class="home-compact-row zone-pre-libertadores">
-        <td class="home-compact-pos">7</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20008-cc0d819fe914.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
-            <span>Santos FC</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">15</td>
-        <td class="home-compact-stat">+5</td>
-        <td class="home-compact-pts"><strong>56</strong></td>
-      </tr><tr class="home-compact-row zone-sulamericana">
-        <td class="home-compact-pos">8</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20007-ffec50c3274a.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
-            <span>Red Bull Bragantino</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">15</td>
-        <td class="home-compact-stat">+5</td>
-        <td class="home-compact-pts"><strong>53</strong></td>
-      </tr><tr class="home-compact-row zone-sulamericana">
-        <td class="home-compact-pos">9</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/60646-9d8dd956a14a.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
-            <span>Vasco da Gama Saf</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">15</td>
-        <td class="home-compact-stat">0</td>
-        <td class="home-compact-pts"><strong>53</strong></td>
-      </tr><tr class="home-compact-row zone-sulamericana">
-        <td class="home-compact-pos">10</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/62194-cbdcd5a2fe27.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
-            <span>Atlético Mineiro</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">14</td>
-        <td class="home-compact-stat">+1</td>
-        <td class="home-compact-pts"><strong>52</strong></td>
+    <table class="home-compact-table" aria-label="Top 10 da Série A 2026">
+      <tbody><tr class="home-compact-row home-leader">
+        <td colspan="6"><a class="home-leader-link" href="clubes/flamengo/">
+          <span class="home-pitch"><img class="home-compact-crest team-crest" src="media/crests/20016-d73606c55f6b.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" /></span>
+          <span class="home-leader-copy"><small>1º · Campeão</small>
+          <strong aria-label="Flamengo">Flamengo</strong>
+          <small>38 J &nbsp; 24 V &nbsp; +43 SG</small></span>
+          <span class="home-leader-total">82<small>PTS</small></span>
+        </a></td>
       </tr></tbody>
-      </table>
-    </div>
+      <tbody><tr class="home-column-labels">
+        <th scope="col" aria-label="Posição">#</th><th scope="col">Clube</th>
+        <th scope="col"><abbr title="Jogos">J</abbr></th>
+        <th scope="col"><abbr title="Vitórias">V</abbr></th>
+        <th scope="col"><abbr title="Saldo de gols">SG</abbr></th>
+        <th scope="col"><abbr title="Pontos">PTS</abbr></th>
+      </tr><tr class="home-compact-row zone-libertadores">
+      <td class="home-compact-pos">2</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="clubes/palmeiras/" aria-label="Palmeiras"><img class="home-compact-crest team-crest" src="media/crests/20002-9146750a6ea1.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" /><span>Palmeiras</span></a></td>
+      <td>38</td><td>21</td><td>+35</td>
+      <td class="home-compact-pts"><strong>75</strong></td>
+    </tr><tr class="home-compact-row zone-libertadores">
+      <td class="home-compact-pos">3</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="clubes/cruzeiro/" aria-label="Cruzeiro"><img class="home-compact-crest team-crest" src="media/crests/59849-c188d6ba44a0.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" /><span>Cruzeiro</span></a></td>
+      <td>38</td><td>22</td><td>+11</td>
+      <td class="home-compact-pts"><strong>72</strong></td>
+    </tr><tr class="home-compact-row zone-libertadores">
+      <td class="home-compact-pos">4</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="clubes/fluminense/" aria-label="Fluminense"><img class="home-compact-crest team-crest" src="media/crests/20014-47dc24297536.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" /><span>Fluminense</span></a></td>
+      <td>38</td><td>18</td><td>+13</td>
+      <td class="home-compact-pts"><strong>63</strong></td>
+    </tr><tr class="home-compact-row zone-libertadores">
+      <td class="home-compact-pos">5</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="clubes/bahia/" aria-label="Bahia"><img class="home-compact-crest team-crest" src="media/crests/61377-fd662daeaa4b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><span>Bahia</span></a></td>
+      <td>38</td><td>16</td><td>+6</td>
+      <td class="home-compact-pts"><strong>60</strong></td>
+    </tr><tr class="home-compact-row zone-pre-libertadores">
+      <td class="home-compact-pos">6</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="clubes/athletico-paranaense/" aria-label="Athletico Paranaense"><img class="home-compact-crest team-crest" src="media/crests/20052-d0d7021af895.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><span>Athletico Paranaense</span></a></td>
+      <td>38</td><td>16</td><td>+6</td>
+      <td class="home-compact-pts"><strong>58</strong></td>
+    </tr><tr class="home-compact-row zone-pre-libertadores">
+      <td class="home-compact-pos">7</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="clubes/santos-fc/" aria-label="Santos FC"><img class="home-compact-crest team-crest" src="media/crests/20008-cc0d819fe914.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><span>Santos</span></a></td>
+      <td>38</td><td>15</td><td>+5</td>
+      <td class="home-compact-pts"><strong>56</strong></td>
+    </tr><tr class="home-compact-row zone-sulamericana">
+      <td class="home-compact-pos">8</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="clubes/red-bull-bragantino/" aria-label="Red Bull Bragantino"><img class="home-compact-crest team-crest" src="media/crests/20007-ffec50c3274a.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><span>Red Bull Bragantino</span></a></td>
+      <td>38</td><td>15</td><td>+5</td>
+      <td class="home-compact-pts"><strong>53</strong></td>
+    </tr><tr class="home-compact-row zone-sulamericana">
+      <td class="home-compact-pos">9</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="clubes/vasco-da-gama/" aria-label="Vasco da Gama Saf"><img class="home-compact-crest team-crest" src="media/crests/60646-9d8dd956a14a.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><span>Vasco da Gama</span></a></td>
+      <td>38</td><td>15</td><td>0</td>
+      <td class="home-compact-pts"><strong>53</strong></td>
+    </tr><tr class="home-compact-row zone-sulamericana">
+      <td class="home-compact-pos">10</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="clubes/atletico-mineiro/" aria-label="Atlético Mineiro"><img class="home-compact-crest team-crest" src="media/crests/62194-cbdcd5a2fe27.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><span>Atlético Mineiro</span></a></td>
+      <td>38</td><td>14</td><td>+1</td>
+      <td class="home-compact-pts"><strong>52</strong></td>
+    </tr></tbody>
+    </table>
   </article>
-      <article class="home-series-card">
+      <article class="home-series-card" id="serie-b">
     <div class="home-series-card-head">
-      <div>
-        <h2><a class="home-card-link" href="serie-b/classificacao/geral/">Série B</a></h2>
-      </div>
-      <div class="home-series-card-meta">
-        <span class="home-card-pill">2026 · Final</span>
-        <span class="home-card-arrow" aria-hidden="true">→</span>
+      <div><h2>Série B</h2><small>2026 · Final</small></div>
+      <div><a href="serie-b/">Playoff →</a>
+        <a href="serie-b/classificacao/geral/" aria-label="Classificação da Série B">Classificação →</a>
       </div>
     </div>
-    <div class="home-compact-table-wrap">
-      <table class="home-compact-table" aria-label="Top 10 da Série B 2026">
-        <thead>
-          <tr>
-            <th scope="col" aria-label="Posição">#</th>
-            <th scope="col">Clube</th>
-            <th scope="col"><abbr title="Jogos">J</abbr></th>
-            <th scope="col"><abbr title="Vitórias">V</abbr></th>
-            <th scope="col"><abbr title="Saldo de gols">SG</abbr></th>
-            <th scope="col"><abbr title="Pontos">PTS</abbr></th>
-          </tr>
-        </thead>
-        <tbody><tr class="home-compact-row zone-promotion">
-        <td class="home-compact-pos">1</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/31514-0dbf82e9f513.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
-            <span>Gremio Novorizontino - Saf</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">21</td>
-        <td class="home-compact-stat">+35</td>
-        <td class="home-compact-pts"><strong>73</strong></td>
+    <table class="home-compact-table" aria-label="Top 10 da Série B 2026">
+      <tbody><tr class="home-compact-row home-leader">
+        <td colspan="6"><a class="home-leader-link" href="serie-b/clubes/gremio-novorizontino/">
+          <span class="home-pitch"><img class="home-compact-crest team-crest" src="media/crests/31514-0dbf82e9f513.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" /></span>
+          <span class="home-leader-copy"><small>1º · Campeão</small>
+          <strong aria-label="Gremio Novorizontino - Saf">Novorizontino</strong>
+          <small>38 J &nbsp; 21 V &nbsp; +35 SG</small></span>
+          <span class="home-leader-total">73<small>PTS</small></span>
+        </a></td>
+      </tr></tbody>
+      <tbody><tr class="home-column-labels">
+        <th scope="col" aria-label="Posição">#</th><th scope="col">Clube</th>
+        <th scope="col"><abbr title="Jogos">J</abbr></th>
+        <th scope="col"><abbr title="Vitórias">V</abbr></th>
+        <th scope="col"><abbr title="Saldo de gols">SG</abbr></th>
+        <th scope="col"><abbr title="Pontos">PTS</abbr></th>
       </tr><tr class="home-compact-row zone-promotion">
-        <td class="home-compact-pos">2</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20027-979e81db68b3.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
-            <span>Juventude</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">20</td>
-        <td class="home-compact-stat">+25</td>
-        <td class="home-compact-pts"><strong>71</strong></td>
-      </tr><tr class="home-compact-row zone-playoff">
-        <td class="home-compact-pos">3</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20079-3073ba7942ac.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
-            <span>Vila Nova</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">19</td>
-        <td class="home-compact-stat">+14</td>
-        <td class="home-compact-pts"><strong>66</strong></td>
-      </tr><tr class="home-compact-row zone-playoff">
-        <td class="home-compact-pos">4</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/63238-da99dd316855.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" />
-            <span>Fortaleza SAF</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">17</td>
-        <td class="home-compact-stat">+12</td>
-        <td class="home-compact-pts"><strong>65</strong></td>
-      </tr><tr class="home-compact-row zone-playoff">
-        <td class="home-compact-pos">5</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20019-926f73b149e0.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
-            <span>Criciúma</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">18</td>
-        <td class="home-compact-stat">+6</td>
-        <td class="home-compact-pts"><strong>62</strong></td>
-      </tr><tr class="home-compact-row zone-playoff">
-        <td class="home-compact-pos">6</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/62261-ca995178db19.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
-            <span>Atlético Goianiense Saf</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">16</td>
-        <td class="home-compact-stat">+11</td>
-        <td class="home-compact-pts"><strong>61</strong></td>
-      </tr><tr class="home-compact-row zone-neutral">
-        <td class="home-compact-pos">7</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20032-a9d9d318de18.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
-            <span>CRB</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">17</td>
-        <td class="home-compact-stat">+6</td>
-        <td class="home-compact-pts"><strong>59</strong></td>
-      </tr><tr class="home-compact-row zone-neutral">
-        <td class="home-compact-pos">8</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20028-8b14a681d957.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
-            <span>Goiás</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">17</td>
-        <td class="home-compact-stat">-5</td>
-        <td class="home-compact-pts"><strong>58</strong></td>
-      </tr><tr class="home-compact-row zone-neutral">
-        <td class="home-compact-pos">9</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20010-0a05acf87bbf.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
-            <span>Sport Recife</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">15</td>
-        <td class="home-compact-stat">+11</td>
-        <td class="home-compact-pts"><strong>58</strong></td>
-      </tr><tr class="home-compact-row zone-neutral">
-        <td class="home-compact-pos">10</td>
-        <td class="home-compact-club">
-          <span class="home-compact-club-inner">
-            <img class="home-compact-crest team-crest" src="media/crests/20106-3e5667cd8477.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" />
-            <span>Operário</span>
-          </span>
-        </td>
-        <td class="home-compact-stat">38</td>
-        <td class="home-compact-stat">16</td>
-        <td class="home-compact-stat">+1</td>
-        <td class="home-compact-pts"><strong>57</strong></td>
-      </tr></tbody>
-      </table>
-    </div>
+      <td class="home-compact-pos">2</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="serie-b/clubes/juventude/" aria-label="Juventude"><img class="home-compact-crest team-crest" src="media/crests/20027-979e81db68b3.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" /><span>Juventude</span></a></td>
+      <td>38</td><td>20</td><td>+25</td>
+      <td class="home-compact-pts"><strong>71</strong></td>
+    </tr><tr class="home-compact-row zone-playoff">
+      <td class="home-compact-pos">3</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="serie-b/clubes/vila-nova/" aria-label="Vila Nova"><img class="home-compact-crest team-crest" src="media/crests/20079-3073ba7942ac.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" /><span>Vila Nova</span></a></td>
+      <td>38</td><td>19</td><td>+14</td>
+      <td class="home-compact-pts"><strong>66</strong></td>
+    </tr><tr class="home-compact-row zone-playoff">
+      <td class="home-compact-pos">4</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="serie-b/clubes/fortaleza/" aria-label="Fortaleza SAF"><img class="home-compact-crest team-crest" src="media/crests/63238-da99dd316855.png" alt="" width="48" height="48" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true" /><span>Fortaleza</span></a></td>
+      <td>38</td><td>17</td><td>+12</td>
+      <td class="home-compact-pts"><strong>65</strong></td>
+    </tr><tr class="home-compact-row zone-playoff">
+      <td class="home-compact-pos">5</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="serie-b/clubes/criciuma/" aria-label="Criciúma"><img class="home-compact-crest team-crest" src="media/crests/20019-926f73b149e0.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><span>Criciúma</span></a></td>
+      <td>38</td><td>18</td><td>+6</td>
+      <td class="home-compact-pts"><strong>62</strong></td>
+    </tr><tr class="home-compact-row zone-playoff">
+      <td class="home-compact-pos">6</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="serie-b/clubes/atletico-goianiense/" aria-label="Atlético Goianiense Saf"><img class="home-compact-crest team-crest" src="media/crests/62261-ca995178db19.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><span>Atlético Goianiense</span></a></td>
+      <td>38</td><td>16</td><td>+11</td>
+      <td class="home-compact-pts"><strong>61</strong></td>
+    </tr><tr class="home-compact-row zone-neutral">
+      <td class="home-compact-pos">7</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="serie-b/clubes/crb/" aria-label="CRB"><img class="home-compact-crest team-crest" src="media/crests/20032-a9d9d318de18.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><span>CRB</span></a></td>
+      <td>38</td><td>17</td><td>+6</td>
+      <td class="home-compact-pts"><strong>59</strong></td>
+    </tr><tr class="home-compact-row zone-neutral">
+      <td class="home-compact-pos">8</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="serie-b/clubes/goias/" aria-label="Goiás"><img class="home-compact-crest team-crest" src="media/crests/20028-8b14a681d957.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><span>Goiás</span></a></td>
+      <td>38</td><td>17</td><td>-5</td>
+      <td class="home-compact-pts"><strong>58</strong></td>
+    </tr><tr class="home-compact-row zone-neutral">
+      <td class="home-compact-pos">9</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="serie-b/clubes/sport-recife/" aria-label="Sport Recife"><img class="home-compact-crest team-crest" src="media/crests/20010-0a05acf87bbf.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><span>Sport Recife</span></a></td>
+      <td>38</td><td>15</td><td>+11</td>
+      <td class="home-compact-pts"><strong>58</strong></td>
+    </tr><tr class="home-compact-row zone-neutral">
+      <td class="home-compact-pos">10</td>
+      <td class="home-compact-club"><a class="home-compact-club-inner" href="serie-b/clubes/operario/" aria-label="Operário"><img class="home-compact-crest team-crest" src="media/crests/20106-3e5667cd8477.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><span>Operário</span></a></td>
+      <td>38</td><td>16</td><td>+1</td>
+      <td class="home-compact-pts"><strong>57</strong></td>
+    </tr></tbody>
+    </table>
   </article>
     </div>
-    <article class="home-history-card">
-      <div class="home-history-card-head">
-        <h2><a class="home-card-link" href="historico/">Histórico Geral</a></h2>
-        <span class="home-card-arrow" aria-hidden="true">→</span>
-      </div>
-      <dl class="home-history-metrics" aria-label="Resumo do acervo histórico">
-        <div>
-          <dt>Série A</dt>
-          <dd><strong>2003–2026</strong><small>24 edições</small></dd>
-        </div>
-        <div>
-          <dt>Clubes</dt>
-          <dd><strong>68</strong><small>47 Série A · 21 Série B</small></dd>
-        </div>
-        <div>
-          <dt>Jogos</dt>
-          <dd><strong>9.545</strong><small>24.485 gols</small></dd>
-        </div>
-        <div>
-          <dt>Confronto direto</dt>
-          <dd><strong>47 clubes</strong><small>Comparação A × B</small></dd>
-        </div>
+    <article class="home-history-card" id="historico">
+      <div><h2><a class="home-card-link" href="historico/">Histórico Geral →</a></h2><small>Série A · 2003–2026</small></div>
+      <dl class="home-history-metrics">
+        <div><dt>Edições</dt><dd>24</dd></div>
+        <div><dt>Clubes</dt><dd>47 <small>87 no acervo</small></dd></div>
+        <div><dt>Jogos</dt><dd>9.545</dd></div>
+        <div><dt>Gols</dt><dd>24.488</dd></div>
       </dl>
-      <div class="home-history-footer">
-        <div class="home-history-crests" aria-hidden="true"><span class="home-history-crest-chip" title="Flamengo: 5 títulos na Série A"><img class="home-history-crest team-crest" src="media/crests/20016-d73606c55f6b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /></span><span class="home-history-crest-chip" title="Palmeiras: 4 títulos na Série A"><img class="home-history-crest team-crest" src="media/crests/20002-9146750a6ea1.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /></span><span class="home-history-crest-chip" title="Corinthians: 4 títulos na Série A"><img class="home-history-crest team-crest" src="media/crests/20001-99bb55e08a4d.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /></span><span class="home-history-crest-chip" title="São Paulo: 3 títulos na Série A"><img class="home-history-crest team-crest" src="media/crests/20005-7105c0a2548d.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /></span><span class="home-history-crest-chip" title="Cruzeiro: 3 títulos na Série A"><img class="home-history-crest team-crest" src="media/crests/59849-c188d6ba44a0.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /></span><span class="home-history-crest-chip" title="Fluminense: 2 títulos na Série A"><img class="home-history-crest team-crest" src="media/crests/20014-47dc24297536.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /></span></div>
-        <span class="home-card-pill">Painel · Clubes · Comparativo</span>
-      </div>
+      <nav aria-label="Acervo histórico"><a href="historico/clubes/">Clubes →</a><a href="historico/comparativo/">Comparativo →</a></nav>
     </article>
   </section>
         </main>
-        <footer class="site-footer"><div class="shell footer-inner"><a class="footer-brand" href="./"><img src="assets/favicon.svg?v=ccebcc66196c" alt="" width="30" height="30" aria-hidden="true" /><strong>Info Brasileirão</strong></a><small class="site-build">Gerado em <time datetime="2026-12-10T11:25:12.360Z">10/12/2026 às 08:25:12</time> · Brasília</small><a href="./#conteudo-principal">Voltar ao topo ↑</a></div><nav class="shell footer-links" aria-label="Links rápidos"><a href="./">Início</a><a href="serie-a/">Série A</a><a href="serie-b/classificacao/geral/">Série B</a><a href="historico/">Histórico Geral</a><a href="historico/clubes/">Clubes</a><a href="historico/comparativo/">Comparativo</a></nav></footer>
+        <footer class="site-footer"><div class="shell footer-inner"><a class="footer-brand" href="./"><img src="assets/favicon.svg?v=ccebcc66196c" alt="" width="30" height="30" aria-hidden="true" /><strong>Info Brasileirão</strong></a><small class="site-build">Gerado em <time datetime="2026-12-12T11:54:10.299Z">12/12/2026 às 08:54:10</time> · Brasília</small><a href="./#conteudo-principal">Voltar ao topo ↑</a></div><nav class="shell footer-links" aria-label="Links rápidos"><a href="./">Início</a><a href="serie-a/">Série A</a><a href="serie-b/classificacao/geral/">Série B</a><a href="historico/">Histórico Geral</a><a href="historico/clubes/">Clubes</a><a href="historico/comparativo/">Comparativo</a></nav></footer>
       </div>
     </div>
     
