@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <base href="../" />
+    <meta name="theme-color" content="#d9dadf" />
+    <script>
+      (() => {
+        const root = document.documentElement;
+        root.classList.remove("no-js");
+        try {
+          if (localStorage.getItem("theme") === "dark") {
+            root.dataset.theme = "dark";
+            document
+              .querySelector('meta[name="theme-color"]')
+              ?.setAttribute("content", "#0c0c0c");
+          }
+        } catch {}
+        if (matchMedia("(max-width: 900px)").matches) {
+          root.dataset.menuCollapsed = "true";
+        }
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" href="assets/google-sans-flex-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/google-sans-code-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" fetchpriority="high" href="assets/styles.css?v=05ef2cb1fddc" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="description" content="Simule os placares dos jogos pendentes do Brasileirão Série A 2027 e veja a classificação atualizar automaticamente a cada resultado." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Info Brasileirão" />
+    <meta property="og:title" content="Simulador do Brasileirão Série A 2027 | Info Brasileirão" />
+    <meta property="og:description" content="Simule os placares dos jogos pendentes do Brasileirão Série A 2027 e veja a classificação atualizar automaticamente a cada resultado." />
+    <meta property="og:url" content="https://infobrasileirao.com.br/simulador/" />
+    <meta property="og:image" content="https://infobrasileirao.com.br/assets/social-preview-527fdaf188c2.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Info Brasileirão, Série A 2027" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Simulador do Brasileirão Série A 2027 | Info Brasileirão" />
+    <meta name="twitter:description" content="Simule os placares dos jogos pendentes do Brasileirão Série A 2027 e veja a classificação atualizar automaticamente a cada resultado." />
+    <meta name="twitter:image" content="https://infobrasileirao.com.br/assets/social-preview-527fdaf188c2.png" />
+    <meta name="twitter:image:alt" content="Info Brasileirão, Série A 2027" />
+    <title>Simulador do Brasileirão Série A 2027 | Info Brasileirão</title>
+    <link rel="canonical" href="https://infobrasileirao.com.br/simulador/" />
+    <link rel="icon" href="favicon.ico?v=ccebcc66196c" sizes="any" />
+    <link rel="icon" href="assets/favicon.svg?v=ccebcc66196c" type="image/svg+xml" />
+    <link rel="icon" href="assets/favicon.png?v=ccebcc66196c" type="image/png" sizes="64x64" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=ccebcc66196c" sizes="180x180" />
+    <link rel="manifest" href="assets/site.webmanifest" />
+    <script type="module" fetchpriority="low" src="assets/navigation.js?v=3d04514b3a37"></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://infobrasileirao.com.br/simulador/#webpage","url":"https://infobrasileirao.com.br/simulador/","name":"Simulador do Brasileirão Série A 2027 | Info Brasileirão","description":"Simule os placares dos jogos pendentes do Brasileirão Série A 2027 e veja a classificação atualizar automaticamente a cada resultado.","inLanguage":"pt-BR","dateModified":"2026-12-22T11:31:36.131Z","isPartOf":{"@id":"https://infobrasileirao.com.br/#website"},"breadcrumb":{"@id":"https://infobrasileirao.com.br/simulador/#breadcrumb"},"about":{"@type":"SportsOrganization","@id":"https://infobrasileirao.com.br/#competition","name":"Brasileirão Série A 2027","sport":"Futebol","url":"https://infobrasileirao.com.br/"},"mainEntity":{"@type":"WebApplication","name":"Simulador do Brasileirão Série A 2027","url":"https://infobrasileirao.com.br/simulador/","applicationCategory":"SportsApplication","operatingSystem":"Any","inLanguage":"pt-BR","isAccessibleForFree":true}},{"@type":"BreadcrumbList","@id":"https://infobrasileirao.com.br/simulador/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://infobrasileirao.com.br/"},{"@type":"ListItem","position":2,"name":"Simulador","item":"https://infobrasileirao.com.br/simulador/"}]}]}</script>
+  </head>
+  <body class="app-body">
+    <a class="skip-link" href="simulador/#conteudo-principal">Pular para o conteúdo</a>
+    <div class="app-layout">
+      <ui-dialog data-navigation-dialog>
+  <ui-dialog-trigger><button class="menu-toggle" type="button" data-menu-toggle aria-controls="primary-navigation" aria-expanded="false" aria-label="Expandir menu" title="Expandir menu"><span class="menu-toggle-lines" aria-hidden="true"><i></i><i></i><i></i></span></button></ui-dialog-trigger>
+  <ui-dialog-backdrop class="navigation-backdrop" hidden></ui-dialog-backdrop>
+  <ui-dialog-content class="navigation-panel" initial-focus='a[aria-current="page"]' hidden>
+    <ui-dialog-title class="visually-hidden">Seções principais</ui-dialog-title>
+    <ui-dialog-close><button class="navigation-close" type="button" aria-label="Fechar menu">×</button></ui-dialog-close>
+  </ui-dialog-content>
+  </ui-dialog>
+  <div class="mobile-masthead"><a href="./">Info Brasileirão<small>Série A · 2027</small></a></div>
+  <nav class="section-nav" id="primary-navigation" data-primary-navigation aria-label="Seções principais">
+    <div class="nav-inner">
+      <a class="nav-brand" href="./" title="Página inicial"><img class="nav-brand-mark" src="assets/favicon.svg?v=ccebcc66196c" alt="" width="40" height="40" aria-hidden="true" /><span><strong>Info Brasileirão</strong><small>Série A · 2027</small></span></a>
+      <div class="nav-links"><div class="competition-switch" role="group" aria-label="Campeonato"><span class="competition-option" aria-current="true">Série A</span><ui-button><a class="competition-option competition-link" href="serie-b/" aria-label="Mudar para Série B">Série B</a></ui-button></div><details class="season-picker"><summary aria-label="Temporada 2027">2027</summary><nav aria-label="Escolher temporada"><a href="serie-a/" aria-label="Temporada 2027" aria-current="true">2027</a><a href="2026/" aria-label="Temporada 2026">2026</a><a href="2025/" aria-label="Temporada 2025">2025</a><a href="2024/" aria-label="Temporada 2024">2024</a><a href="2023/" aria-label="Temporada 2023">2023</a><a href="2022/" aria-label="Temporada 2022">2022</a><a href="2021/" aria-label="Temporada 2021">2021</a><a href="2020/" aria-label="Temporada 2020">2020</a><a href="2019/" aria-label="Temporada 2019">2019</a><a href="2018/" aria-label="Temporada 2018">2018</a><a href="2017/" aria-label="Temporada 2017">2017</a><a href="2016/" aria-label="Temporada 2016">2016</a><a href="2015/" aria-label="Temporada 2015">2015</a><a href="2014/" aria-label="Temporada 2014">2014</a><a href="2013/" aria-label="Temporada 2013">2013</a><a href="2012/" aria-label="Temporada 2012">2012</a><a href="2011/" aria-label="Temporada 2011">2011</a><a href="2010/" aria-label="Temporada 2010">2010</a><a href="2009/" aria-label="Temporada 2009">2009</a><a href="2008/" aria-label="Temporada 2008">2008</a><a href="2007/" aria-label="Temporada 2007">2007</a><a href="2006/" aria-label="Temporada 2006">2006</a><a href="2005/" aria-label="Temporada 2005">2005</a><a href="2004/" aria-label="Temporada 2004">2004</a><a href="2003/" aria-label="Temporada 2003">2003</a></nav></details><a class="nav-link " href="serie-a/"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16M9 5v14" /></svg></span><span class="nav-label-full">Classificação</span><span class="nav-label-compact">Tabela</span></a><a class="nav-link " href="estatisticas/sequencia-de-vitorias/"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m6 10V5m6 14v-7m4 7H2" /></svg></span><span class="nav-label-full">Estatísticas</span><span class="nav-label-compact">Estat.</span></a><a class="nav-link active" href="simulador/" aria-current="page"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10m4 0h2M4 17h2m4 0h10M14 4v6M6 14v6" /></svg></span><span class="nav-label-full">Simular resultados</span><span class="nav-label-compact">Simular</span></a><a class="nav-link " href="rodadas/1/"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M8 3v4m8-4v4M3 10h18" /></svg></span><span class="nav-label-full">Rodadas</span><span class="nav-label-compact">Rodadas</span></a><a class="nav-link " href="artilharia/"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></svg></span><span class="nav-label-full">Artilharia</span><span class="nav-label-compact">Gols</span></a><a class="nav-link " href="historico/"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8" /><path d="M3 3v5h5M12 7v5l3 2" /></svg></span><span class="nav-label-full">Histórico</span><span class="nav-label-compact">Histórico</span></a></div>
+      <ui-toggle class="theme-toggle-root" data-theme-toggle><button class="theme-toggle" type="button" aria-label="Modo escuro" title="Mudar para modo escuro"><ui-toggle-icon class="theme-toggle-icon" aria-hidden="true"><svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" /></svg><svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" /></svg></ui-toggle-icon></button></ui-toggle>
+    </div>
+  </nav>
+      <div class="app-content">
+        <main class="shell main-content static-main" id="conteudo-principal" tabindex="-1">
+          <section class="section-block simulator-section" id="simulador" data-result-simulator>
+    <div class="section-heading"><div><h1>Simular resultados</h1></div></div>
+    <noscript><p class="component-note">Ative o JavaScript para preencher placares e calcular a classificação simulada.</p></noscript>
+    <div class="simulation-feedback">
+      <p role="status" aria-live="polite" aria-atomic="true" data-simulator-status>Preencha os dois placares para simular uma partida.</p>
+      <a href="simulador/#classificacao-simulada" class="simulation-jump" data-simulation-jump hidden>Ver classificação atualizada ↓</a>
+    </div>
+    <div class="simulator-layout">
+      <div class="simulator-rounds" id="jogos-simulados" tabindex="-1" aria-label="Jogos para simular">
+        <nav class="simulator-round-navigation" aria-label="Navegar pelas rodadas">
+                <button type="button" data-round-step="-1" aria-label="Rodada anterior" disabled>←</button>
+                <span><strong data-active-round aria-live="polite">Rodada 1</strong><small data-round-position>1 de 38</small></span>
+                <button type="button" data-round-step="1" aria-label="Próxima rodada">→</button>
+              </nav><section class="simulator-round" data-simulator-round data-round-number="1">
+    <h2 class="visually-hidden">Rodada 1</h2>
+    
+      <div class="simulator-round-heading" id="kickoff-1-0">
+        <span data-match-date="2027-01-27">quarta, 27 de jan</span>
+      </div>
+      <div><article class="simulator-match" aria-describedby="kickoff-1-0" data-simulation-match data-match-id="361000">
+    <p class="simulator-match-hint" data-match-hint hidden>Preencha os dois placares.</p>
+    <div class="simulator-scoreboard">
+      <div class="simulator-match-team home"><img class="simulator-match-badge team-crest" src="media/crests/20014-47dc24297536.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Fluminense">Fluminense</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Fluminense contra Mirassol, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de fluminense contra mirassol, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Fluminense contra Mirassol, rodada 1" data-simulation-score data-side="home" data-team-id="20014" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de fluminense contra mirassol, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+      <div class="simulator-match-team away"><img class="simulator-match-badge team-crest" src="media/crests/20385-b62077f0847b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Mirassol">Mirassol</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Mirassol contra Fluminense, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de mirassol contra fluminense, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Mirassol contra Fluminense, rodada 1" data-simulation-score data-side="away" data-team-id="20385" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de mirassol contra fluminense, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+    </div>
+  </article><article class="simulator-match" aria-describedby="kickoff-1-0" data-simulation-match data-match-id="361001">
+    <p class="simulator-match-hint" data-match-hint hidden>Preencha os dois placares.</p>
+    <div class="simulator-scoreboard">
+      <div class="simulator-match-team home"><img class="simulator-match-badge team-crest" src="media/crests/60646-9d8dd956a14a.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Vasco da Gama Saf">Vasco da Gama</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Vasco da Gama Saf contra Corinthians, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de vasco da gama saf contra corinthians, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Vasco da Gama Saf contra Corinthians, rodada 1" data-simulation-score data-side="home" data-team-id="60646" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de vasco da gama saf contra corinthians, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+      <div class="simulator-match-team away"><img class="simulator-match-badge team-crest" src="media/crests/20001-99bb55e08a4d.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Corinthians">Corinthians</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Corinthians contra Vasco da Gama Saf, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de corinthians contra vasco da gama saf, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Corinthians contra Vasco da Gama Saf, rodada 1" data-simulation-score data-side="away" data-team-id="20001" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de corinthians contra vasco da gama saf, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+    </div>
+  </article><article class="simulator-match" aria-describedby="kickoff-1-0" data-simulation-match data-match-id="361002">
+    <p class="simulator-match-hint" data-match-hint hidden>Preencha os dois placares.</p>
+    <div class="simulator-scoreboard">
+      <div class="simulator-match-team home"><img class="simulator-match-badge team-crest" src="media/crests/20002-9146750a6ea1.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Palmeiras">Palmeiras</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Palmeiras contra Fortaleza SAF, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de palmeiras contra fortaleza saf, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Palmeiras contra Fortaleza SAF, rodada 1" data-simulation-score data-side="home" data-team-id="20002" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de palmeiras contra fortaleza saf, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+      <div class="simulator-match-team away"><img class="simulator-match-badge team-crest" src="media/crests/63238-da99dd316855.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Fortaleza SAF">Fortaleza</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Fortaleza SAF contra Palmeiras, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de fortaleza saf contra palmeiras, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Fortaleza SAF contra Palmeiras, rodada 1" data-simulation-score data-side="away" data-team-id="63238" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de fortaleza saf contra palmeiras, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+    </div>
+  </article><article class="simulator-match" aria-describedby="kickoff-1-0" data-simulation-match data-match-id="361003">
+    <p class="simulator-match-hint" data-match-hint hidden>Preencha os dois placares.</p>
+    <div class="simulator-scoreboard">
+      <div class="simulator-match-team home"><img class="simulator-match-badge team-crest" src="media/crests/20005-7105c0a2548d.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="São Paulo">São Paulo</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de São Paulo contra Bahia, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de são paulo contra bahia, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de São Paulo contra Bahia, rodada 1" data-simulation-score data-side="home" data-team-id="20005" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de são paulo contra bahia, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+      <div class="simulator-match-team away"><img class="simulator-match-badge team-crest" src="media/crests/61377-fd662daeaa4b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Bahia">Bahia</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Bahia contra São Paulo, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de bahia contra são paulo, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Bahia contra São Paulo, rodada 1" data-simulation-score data-side="away" data-team-id="61377" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de bahia contra são paulo, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+    </div>
+  </article><article class="simulator-match" aria-describedby="kickoff-1-0" data-simulation-match data-match-id="361004">
+    <p class="simulator-match-hint" data-match-hint hidden>Preencha os dois placares.</p>
+    <div class="simulator-scoreboard">
+      <div class="simulator-match-team home"><img class="simulator-match-badge team-crest" src="media/crests/31514-0dbf82e9f513.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Gremio Novorizontino - Saf">Novorizontino</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Gremio Novorizontino - Saf contra Coritiba SAF, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de gremio novorizontino - saf contra coritiba saf, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Gremio Novorizontino - Saf contra Coritiba SAF, rodada 1" data-simulation-score data-side="home" data-team-id="31514" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de gremio novorizontino - saf contra coritiba saf, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+      <div class="simulator-match-team away"><img class="simulator-match-badge team-crest" src="media/crests/61590-4cb95ebdcf26.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Coritiba SAF">Coritiba</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Coritiba SAF contra Gremio Novorizontino - Saf, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de coritiba saf contra gremio novorizontino - saf, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Coritiba SAF contra Gremio Novorizontino - Saf, rodada 1" data-simulation-score data-side="away" data-team-id="61590" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de coritiba saf contra gremio novorizontino - saf, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+    </div>
+  </article><article class="simulator-match" aria-describedby="kickoff-1-0" data-simulation-match data-match-id="361005">
+    <p class="simulator-match-hint" data-match-hint hidden>Preencha os dois placares.</p>
+    <div class="simulator-scoreboard">
+      <div class="simulator-match-team home"><img class="simulator-match-badge team-crest" src="media/crests/62194-cbdcd5a2fe27.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Atlético Mineiro">Atlético Mineiro</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Atlético Mineiro contra Juventude, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de atlético mineiro contra juventude, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Atlético Mineiro contra Juventude, rodada 1" data-simulation-score data-side="home" data-team-id="62194" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de atlético mineiro contra juventude, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+      <div class="simulator-match-team away"><img class="simulator-match-badge team-crest" src="media/crests/20027-979e81db68b3.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Juventude">Juventude</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Juventude contra Atlético Mineiro, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de juventude contra atlético mineiro, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Juventude contra Atlético Mineiro, rodada 1" data-simulation-score data-side="away" data-team-id="20027" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de juventude contra atlético mineiro, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+    </div>
+  </article><article class="simulator-match" aria-describedby="kickoff-1-0" data-simulation-match data-match-id="361006">
+    <p class="simulator-match-hint" data-match-hint hidden>Preencha os dois placares.</p>
+    <div class="simulator-scoreboard">
+      <div class="simulator-match-team home"><img class="simulator-match-badge team-crest" src="media/crests/20013-bb89417d7aed.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Grêmio">Grêmio</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Grêmio contra Red Bull Bragantino, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de grêmio contra red bull bragantino, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Grêmio contra Red Bull Bragantino, rodada 1" data-simulation-score data-side="home" data-team-id="20013" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de grêmio contra red bull bragantino, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+      <div class="simulator-match-team away"><img class="simulator-match-badge team-crest" src="media/crests/20007-ffec50c3274a.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Red Bull Bragantino">Red Bull Bragantino</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Red Bull Bragantino contra Grêmio, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de red bull bragantino contra grêmio, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Red Bull Bragantino contra Grêmio, rodada 1" data-simulation-score data-side="away" data-team-id="20007" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de red bull bragantino contra grêmio, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+    </div>
+  </article><article class="simulator-match" aria-describedby="kickoff-1-0" data-simulation-match data-match-id="361007">
+    <p class="simulator-match-hint" data-match-hint hidden>Preencha os dois placares.</p>
+    <div class="simulator-scoreboard">
+      <div class="simulator-match-team home"><img class="simulator-match-badge team-crest" src="media/crests/20052-d0d7021af895.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Athletico Paranaense">Athletico Paranaense</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Athletico Paranaense contra Santos FC, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de athletico paranaense contra santos fc, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Athletico Paranaense contra Santos FC, rodada 1" data-simulation-score data-side="home" data-team-id="20052" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de athletico paranaense contra santos fc, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+      <div class="simulator-match-team away"><img class="simulator-match-badge team-crest" src="media/crests/20008-cc0d819fe914.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Santos FC">Santos</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Santos FC contra Athletico Paranaense, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de santos fc contra athletico paranaense, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Santos FC contra Athletico Paranaense, rodada 1" data-simulation-score data-side="away" data-team-id="20008" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de santos fc contra athletico paranaense, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+    </div>
+  </article><article class="simulator-match" aria-describedby="kickoff-1-0" data-simulation-match data-match-id="361008">
+    <p class="simulator-match-hint" data-match-hint hidden>Preencha os dois placares.</p>
+    <div class="simulator-scoreboard">
+      <div class="simulator-match-team home"><img class="simulator-match-badge team-crest" src="media/crests/20018-ebb769819b7b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Vitória">Vitória</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Vitória contra Cruzeiro, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de vitória contra cruzeiro, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Vitória contra Cruzeiro, rodada 1" data-simulation-score data-side="home" data-team-id="20018" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de vitória contra cruzeiro, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+      <div class="simulator-match-team away"><img class="simulator-match-badge team-crest" src="media/crests/59849-c188d6ba44a0.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Cruzeiro">Cruzeiro</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Cruzeiro contra Vitória, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de cruzeiro contra vitória, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Cruzeiro contra Vitória, rodada 1" data-simulation-score data-side="away" data-team-id="59849" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de cruzeiro contra vitória, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+    </div>
+  </article><article class="simulator-match" aria-describedby="kickoff-1-0" data-simulation-match data-match-id="361009">
+    <p class="simulator-match-hint" data-match-hint hidden>Preencha os dois placares.</p>
+    <div class="simulator-scoreboard">
+      <div class="simulator-match-team home"><img class="simulator-match-badge team-crest" src="media/crests/20079-3073ba7942ac.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Vila Nova">Vila Nova</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Vila Nova contra Flamengo, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de vila nova contra flamengo, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Vila Nova contra Flamengo, rodada 1" data-simulation-score data-side="home" data-team-id="20079" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de vila nova contra flamengo, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+      <div class="simulator-match-team away"><img class="simulator-match-badge team-crest" src="media/crests/20016-d73606c55f6b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Flamengo">Flamengo</strong><ui-field class="score-field">
+    <ui-field-label class="visually-hidden">Gols de Flamengo contra Vila Nova, rodada 1</ui-field-label>
+    <ui-number-input min="0" max="99" step="1" small-step="1" locale="pt-BR">
+      <ui-number-input-group class="score-stepper">
+        <ui-number-input-decrement><button type="button" aria-label="Reduzir gols de flamengo contra vila nova, rodada 1">−</button></ui-number-input-decrement>
+        <ui-number-input-control><input type="number" min="0" max="99" step="1" inputmode="numeric" autocomplete="off" aria-label="Gols de Flamengo contra Vila Nova, rodada 1" data-simulation-score data-side="away" data-team-id="20016" /></ui-number-input-control>
+        <ui-number-input-increment><button type="button" aria-label="Aumentar gols de flamengo contra vila nova, rodada 1">+</button></ui-number-input-increment>
+      </ui-number-input-group>
+    </ui-number-input>
+  </ui-field></div>
+    </div>
+  </article></div>
+  </section><script type="application/json" data-simulator-data>{"dynamicQualificationZones":false,"playedMatches":[],"teams":{"20001":{"id":"20001","name":"Corinthians","shortName":"Corinthians","crest":"media/crests/20001-99bb55e08a4d.png","abbreviation":"COR","background":"#333333","foreground":"#ffffff"},"20002":{"id":"20002","name":"Palmeiras","shortName":"Palmeiras","crest":"media/crests/20002-9146750a6ea1.png","abbreviation":"PAL","background":"#1b5e37","foreground":"#ffffff"},"20005":{"id":"20005","name":"São Paulo","shortName":"São Paulo","crest":"media/crests/20005-7105c0a2548d.png","abbreviation":"SAO","background":"#b0202c","foreground":"#ffffff"},"20007":{"id":"20007","name":"Red Bull Bragantino","shortName":"Red Bull Bragantino","crest":"media/crests/20007-ffec50c3274a.png","abbreviation":"RBB","background":"#c11430","foreground":"#ffffff"},"20008":{"id":"20008","name":"Santos FC","shortName":"Santos","crest":"media/crests/20008-cc0d819fe914.png","abbreviation":"SAN","background":"#4a4a4a","foreground":"#ffffff"},"20013":{"id":"20013","name":"Grêmio","shortName":"Grêmio","crest":"media/crests/20013-bb89417d7aed.png","abbreviation":"GRE","background":"#1a63a8","foreground":"#ffffff"},"20014":{"id":"20014","name":"Fluminense","shortName":"Fluminense","crest":"media/crests/20014-47dc24297536.png","abbreviation":"FLU","background":"#7a1f37","foreground":"#ffffff"},"20016":{"id":"20016","name":"Flamengo","shortName":"Flamengo","crest":"media/crests/20016-d73606c55f6b.png","abbreviation":"FLA","background":"#a81a1a","foreground":"#ffffff"},"20018":{"id":"20018","name":"Vitória","shortName":"Vitória","crest":"media/crests/20018-ebb769819b7b.png","abbreviation":"VIT","background":"#a01c22","foreground":"#ffffff"},"20027":{"id":"20027","name":"Juventude","shortName":"Juventude","crest":"media/crests/20027-979e81db68b3.png","abbreviation":"JUV","background":"#176b3b","foreground":"#ffffff"},"20052":{"id":"20052","name":"Athletico Paranaense","shortName":"Athletico Paranaense","crest":"media/crests/20052-d0d7021af895.png","abbreviation":"CAP","background":"#9c1420","foreground":"#ffffff"},"20079":{"id":"20079","name":"Vila Nova","shortName":"Vila Nova","crest":"media/crests/20079-3073ba7942ac.png","abbreviation":"VIL","background":"#b31b2a","foreground":"#ffffff"},"20385":{"id":"20385","name":"Mirassol","shortName":"Mirassol","crest":"media/crests/20385-b62077f0847b.png","abbreviation":"MIR","background":"#1c7a3f","foreground":"#ffffff"},"31514":{"id":"31514","name":"Gremio Novorizontino - Saf","shortName":"Novorizontino","crest":"media/crests/31514-0dbf82e9f513.png","abbreviation":"NOV","background":"#e8bd20","foreground":"#12233f"},"59849":{"id":"59849","name":"Cruzeiro","shortName":"Cruzeiro","crest":"media/crests/59849-c188d6ba44a0.png","abbreviation":"CRU","background":"#1e3a8a","foreground":"#ffffff"},"60646":{"id":"60646","name":"Vasco da Gama Saf","shortName":"Vasco da Gama","crest":"media/crests/60646-9d8dd956a14a.png","abbreviation":"VAS","background":"#262626","foreground":"#ffffff"},"61377":{"id":"61377","name":"Bahia","shortName":"Bahia","crest":"media/crests/61377-fd662daeaa4b.png","abbreviation":"BAH","background":"#1a4fa0","foreground":"#ffffff"},"61590":{"id":"61590","name":"Coritiba SAF","shortName":"Coritiba","crest":"media/crests/61590-4cb95ebdcf26.png","abbreviation":"CFC","background":"#125c3f","foreground":"#ffffff"},"62194":{"id":"62194","name":"Atlético Mineiro","shortName":"Atlético Mineiro","crest":"media/crests/62194-cbdcd5a2fe27.png","abbreviation":"CAM","background":"#2b2b2b","foreground":"#ffffff"},"63238":{"id":"63238","name":"Fortaleza SAF","shortName":"Fortaleza","crest":"media/crests/63238-da99dd316855.png","abbreviation":"FOR","background":"#24559c","foreground":"#ffffff"}},"rounds":[{"number":1,"matches":[{"id":"361000","date":"2027-01-27","time":null,"homeTeamId":"20014","awayTeamId":"20385"},{"id":"361001","date":"2027-01-27","time":null,"homeTeamId":"60646","awayTeamId":"20001"},{"id":"361002","date":"2027-01-27","time":null,"homeTeamId":"20002","awayTeamId":"63238"},{"id":"361003","date":"2027-01-27","time":null,"homeTeamId":"20005","awayTeamId":"61377"},{"id":"361004","date":"2027-01-27","time":null,"homeTeamId":"31514","awayTeamId":"61590"},{"id":"361005","date":"2027-01-27","time":null,"homeTeamId":"62194","awayTeamId":"20027"},{"id":"361006","date":"2027-01-27","time":null,"homeTeamId":"20013","awayTeamId":"20007"},{"id":"361007","date":"2027-01-27","time":null,"homeTeamId":"20052","awayTeamId":"20008"},{"id":"361008","date":"2027-01-27","time":null,"homeTeamId":"20018","awayTeamId":"59849"},{"id":"361009","date":"2027-01-27","time":null,"homeTeamId":"20079","awayTeamId":"20016"}]},{"number":2,"matches":[{"id":"361040","date":"2027-02-03","time":null,"homeTeamId":"20016","awayTeamId":"20052"},{"id":"361041","date":"2027-02-03","time":null,"homeTeamId":"20007","awayTeamId":"20018"},{"id":"361042","date":"2027-02-03","time":null,"homeTeamId":"20001","awayTeamId":"20014"},{"id":"361043","date":"2027-02-03","time":null,"homeTeamId":"20008","awayTeamId":"62194"},{"id":"361044","date":"2027-02-03","time":null,"homeTeamId":"20385","awayTeamId":"20013"},{"id":"361045","date":"2027-02-03","time":null,"homeTeamId":"59849","awayTeamId":"20002"},{"id":"361046","date":"2027-02-03","time":null,"homeTeamId":"20027","awayTeamId":"20005"},{"id":"361047","date":"2027-02-03","time":null,"homeTeamId":"61590","awayTeamId":"60646"},{"id":"361048","date":"2027-02-03","time":null,"homeTeamId":"61377","awayTeamId":"31514"},{"id":"361049","date":"2027-02-03","time":null,"homeTeamId":"63238","awayTeamId":"20079"}]},{"number":3,"matches":[{"id":"361070","date":"2027-02-10","time":null,"homeTeamId":"20014","awayTeamId":"61377"},{"id":"361071","date":"2027-02-10","time":null,"homeTeamId":"20007","awayTeamId":"20385"},{"id":"361072","date":"2027-02-10","time":null,"homeTeamId":"20002","awayTeamId":"60646"},{"id":"361073","date":"2027-02-10","time":null,"homeTeamId":"20005","awayTeamId":"59849"},{"id":"361074","date":"2027-02-10","time":null,"homeTeamId":"31514","awayTeamId":"20008"},{"id":"361075","date":"2027-02-10","time":null,"homeTeamId":"62194","awayTeamId":"20001"},{"id":"361076","date":"2027-02-10","time":null,"homeTeamId":"20013","awayTeamId":"20016"},{"id":"361077","date":"2027-02-10","time":null,"homeTeamId":"20052","awayTeamId":"20027"},{"id":"361078","date":"2027-02-10","time":null,"homeTeamId":"20018","awayTeamId":"20079"},{"id":"361079","date":"2027-02-10","time":null,"homeTeamId":"63238","awayTeamId":"61590"}]},{"number":4,"matches":[{"id":"361100","date":"2027-02-17","time":null,"homeTeamId":"20016","awayTeamId":"63238"},{"id":"361101","date":"2027-02-17","time":null,"homeTeamId":"60646","awayTeamId":"31514"},{"id":"361102","date":"2027-02-17","time":null,"homeTeamId":"20001","awayTeamId":"20007"},{"id":"361103","date":"2027-02-17","time":null,"homeTeamId":"20008","awayTeamId":"20018"},{"id":"361104","date":"2027-02-17","time":null,"homeTeamId":"20385","awayTeamId":"20005"},{"id":"361105","date":"2027-02-17","time":null,"homeTeamId":"59849","awayTeamId":"20014"},{"id":"361106","date":"2027-02-17","time":null,"homeTeamId":"20027","awayTeamId":"20002"},{"id":"361107","date":"2027-02-17","time":null,"homeTeamId":"61590","awayTeamId":"20013"},{"id":"361108","date":"2027-02-17","time":null,"homeTeamId":"61377","awayTeamId":"62194"},{"id":"361109","date":"2027-02-17","time":null,"homeTeamId":"20079","awayTeamId":"20052"}]},{"number":5,"matches":[{"id":"361130","date":"2027-03-10","time":null,"homeTeamId":"20014","awayTeamId":"20013"},{"id":"361131","date":"2027-03-10","time":null,"homeTeamId":"60646","awayTeamId":"20016"},{"id":"361132","date":"2027-03-10","time":null,"homeTeamId":"20002","awayTeamId":"20385"},{"id":"361133","date":"2027-03-10","time":null,"homeTeamId":"20005","awayTeamId":"20001"},{"id":"361134","date":"2027-03-10","time":null,"homeTeamId":"31514","awayTeamId":"20007"},{"id":"361135","date":"2027-03-10","time":null,"homeTeamId":"62194","awayTeamId":"59849"},{"id":"361136","date":"2027-03-10","time":null,"homeTeamId":"20027","awayTeamId":"20079"},{"id":"361137","date":"2027-03-10","time":null,"homeTeamId":"20052","awayTeamId":"61590"},{"id":"361138","date":"2027-03-10","time":null,"homeTeamId":"61377","awayTeamId":"20018"},{"id":"361139","date":"2027-03-10","time":null,"homeTeamId":"63238","awayTeamId":"20008"}]},{"number":6,"matches":[{"id":"361160","date":"2027-03-14","time":null,"homeTeamId":"20016","awayTeamId":"20027"},{"id":"361161","date":"2027-03-14","time":null,"homeTeamId":"20007","awayTeamId":"61590"},{"id":"361162","date":"2027-03-14","time":null,"homeTeamId":"20001","awayTeamId":"31514"},{"id":"361163","date":"2027-03-14","time":null,"homeTeamId":"20008","awayTeamId":"20002"},{"id":"361165","date":"2027-03-14","time":null,"homeTeamId":"20385","awayTeamId":"63238"},{"id":"361167","date":"2027-03-14","time":null,"homeTeamId":"59849","awayTeamId":"61377"},{"id":"361169","date":"2027-03-14","time":null,"homeTeamId":"20013","awayTeamId":"62194"},{"id":"361170","date":"2027-03-14","time":null,"homeTeamId":"20052","awayTeamId":"20014"},{"id":"361172","date":"2027-03-14","time":null,"homeTeamId":"20018","awayTeamId":"20005"},{"id":"361174","date":"2027-03-14","time":null,"homeTeamId":"20079","awayTeamId":"60646"}]},{"number":7,"matches":[{"id":"361200","date":"2027-03-21","time":null,"homeTeamId":"20014","awayTeamId":"20079"},{"id":"361201","date":"2027-03-21","time":null,"homeTeamId":"60646","awayTeamId":"20052"},{"id":"361202","date":"2027-03-21","time":null,"homeTeamId":"20002","awayTeamId":"20016"},{"id":"361203","date":"2027-03-21","time":null,"homeTeamId":"20005","awayTeamId":"20013"},{"id":"361204","date":"2027-03-21","time":null,"homeTeamId":"31514","awayTeamId":"20018"},{"id":"361205","date":"2027-03-21","time":null,"homeTeamId":"62194","awayTeamId":"20007"},{"id":"361206","date":"2027-03-21","time":null,"homeTeamId":"20027","awayTeamId":"59849"},{"id":"361207","date":"2027-03-21","time":null,"homeTeamId":"61590","awayTeamId":"20385"},{"id":"361208","date":"2027-03-21","time":null,"homeTeamId":"61377","awayTeamId":"20008"},{"id":"361209","date":"2027-03-21","time":null,"homeTeamId":"63238","awayTeamId":"20001"}]},{"number":8,"matches":[{"id":"361230","date":"2027-03-31","time":null,"homeTeamId":"20014","awayTeamId":"62194"},{"id":"361231","date":"2027-03-31","time":null,"homeTeamId":"20007","awayTeamId":"20005"},{"id":"361232","date":"2027-03-31","time":null,"homeTeamId":"20001","awayTeamId":"61590"},{"id":"361233","date":"2027-03-31","time":null,"homeTeamId":"20008","awayTeamId":"20016"},{"id":"361234","date":"2027-03-31","time":null,"homeTeamId":"20385","awayTeamId":"61377"},{"id":"361235","date":"2027-03-31","time":null,"homeTeamId":"59849","awayTeamId":"60646"},{"id":"361236","date":"2027-03-31","time":null,"homeTeamId":"20013","awayTeamId":"63238"},{"id":"361237","date":"2027-03-31","time":null,"homeTeamId":"20052","awayTeamId":"31514"},{"id":"361238","date":"2027-03-31","time":null,"homeTeamId":"20018","awayTeamId":"20027"},{"id":"361239","date":"2027-03-31","time":null,"homeTeamId":"20079","awayTeamId":"20002"}]},{"number":9,"matches":[{"id":"361260","date":"2027-04-04","time":null,"homeTeamId":"20016","awayTeamId":"59849"},{"id":"361261","date":"2027-04-04","time":null,"homeTeamId":"60646","awayTeamId":"20013"},{"id":"361262","date":"2027-04-04","time":null,"homeTeamId":"20002","awayTeamId":"20052"},{"id":"361263","date":"2027-04-04","time":null,"homeTeamId":"20008","awayTeamId":"20005"},{"id":"361264","date":"2027-04-04","time":null,"homeTeamId":"31514","awayTeamId":"20385"},{"id":"361265","date":"2027-04-04","time":null,"homeTeamId":"62194","awayTeamId":"20018"},{"id":"361266","date":"2027-04-04","time":null,"homeTeamId":"20027","awayTeamId":"20014"},{"id":"361267","date":"2027-04-04","time":null,"homeTeamId":"61590","awayTeamId":"20079"},{"id":"361268","date":"2027-04-04","time":null,"homeTeamId":"61377","awayTeamId":"20001"},{"id":"361269","date":"2027-04-04","time":null,"homeTeamId":"63238","awayTeamId":"20007"}]},{"number":10,"matches":[{"id":"361290","date":"2027-04-11","time":null,"homeTeamId":"20014","awayTeamId":"20016"},{"id":"361291","date":"2027-04-11","time":null,"homeTeamId":"20007","awayTeamId":"20027"},{"id":"361292","date":"2027-04-11","time":null,"homeTeamId":"20002","awayTeamId":"20001"},{"id":"361293","date":"2027-04-11","time":null,"homeTeamId":"20005","awayTeamId":"31514"},{"id":"361294","date":"2027-04-11","time":null,"homeTeamId":"20385","awayTeamId":"59849"},{"id":"361295","date":"2027-04-11","time":null,"homeTeamId":"62194","awayTeamId":"61590"},{"id":"361296","date":"2027-04-11","time":null,"homeTeamId":"20013","awayTeamId":"20008"},{"id":"361297","date":"2027-04-11","time":null,"homeTeamId":"20052","awayTeamId":"63238"},{"id":"361298","date":"2027-04-11","time":null,"homeTeamId":"20018","awayTeamId":"60646"},{"id":"361299","date":"2027-04-11","time":null,"homeTeamId":"20079","awayTeamId":"61377"}]},{"number":11,"matches":[{"id":"361320","date":"2027-04-18","time":null,"homeTeamId":"20016","awayTeamId":"20018"},{"id":"361321","date":"2027-04-18","time":null,"homeTeamId":"60646","awayTeamId":"62194"},{"id":"361322","date":"2027-04-18","time":null,"homeTeamId":"20001","awayTeamId":"20079"},{"id":"361323","date":"2027-04-18","time":null,"homeTeamId":"20008","awayTeamId":"20385"},{"id":"361324","date":"2027-04-18","time":null,"homeTeamId":"31514","awayTeamId":"20002"},{"id":"361325","date":"2027-04-18","time":null,"homeTeamId":"59849","awayTeamId":"20052"},{"id":"361326","date":"2027-04-18","time":null,"homeTeamId":"20027","awayTeamId":"20013"},{"id":"361327","date":"2027-04-18","time":null,"homeTeamId":"61590","awayTeamId":"20005"},{"id":"361328","date":"2027-04-18","time":null,"homeTeamId":"61377","awayTeamId":"20007"},{"id":"361329","date":"2027-04-18","time":null,"homeTeamId":"63238","awayTeamId":"20014"}]},{"number":12,"matches":[{"id":"361350","date":"2027-04-25","time":null,"homeTeamId":"20014","awayTeamId":"20008"},{"id":"361351","date":"2027-04-25","time":null,"homeTeamId":"20007","awayTeamId":"59849"},{"id":"361352","date":"2027-04-25","time":null,"homeTeamId":"20001","awayTeamId":"20027"},{"id":"361353","date":"2027-04-25","time":null,"homeTeamId":"20005","awayTeamId":"60646"},{"id":"361354","date":"2027-04-25","time":null,"homeTeamId":"20385","awayTeamId":"20016"},{"id":"361355","date":"2027-04-25","time":null,"homeTeamId":"62194","awayTeamId":"20079"},{"id":"361356","date":"2027-04-25","time":null,"homeTeamId":"20013","awayTeamId":"20052"},{"id":"361357","date":"2027-04-25","time":null,"homeTeamId":"61590","awayTeamId":"61377"},{"id":"361358","date":"2027-04-25","time":null,"homeTeamId":"20018","awayTeamId":"20002"},{"id":"361359","date":"2027-04-25","time":null,"homeTeamId":"63238","awayTeamId":"31514"}]},{"number":13,"matches":[{"id":"361340","date":"2027-05-02","time":null,"homeTeamId":"20016","awayTeamId":"20001"},{"id":"361341","date":"2027-05-02","time":null,"homeTeamId":"60646","awayTeamId":"20007"},{"id":"361342","date":"2027-05-02","time":null,"homeTeamId":"20002","awayTeamId":"62194"},{"id":"361343","date":"2027-05-02","time":null,"homeTeamId":"20008","awayTeamId":"61590"},{"id":"361344","date":"2027-05-02","time":null,"homeTeamId":"31514","awayTeamId":"20014"},{"id":"361345","date":"2027-05-02","time":null,"homeTeamId":"59849","awayTeamId":"20013"},{"id":"361346","date":"2027-05-02","time":null,"homeTeamId":"20027","awayTeamId":"20385"},{"id":"361347","date":"2027-05-02","time":null,"homeTeamId":"20052","awayTeamId":"20018"},{"id":"361348","date":"2027-05-02","time":null,"homeTeamId":"61377","awayTeamId":"63238"},{"id":"361349","date":"2027-05-02","time":null,"homeTeamId":"20079","awayTeamId":"20005"}]},{"number":14,"matches":[{"id":"361330","date":"2027-05-09","time":null,"homeTeamId":"20014","awayTeamId":"60646"},{"id":"361331","date":"2027-05-09","time":null,"homeTeamId":"20007","awayTeamId":"20002"},{"id":"361332","date":"2027-05-09","time":null,"homeTeamId":"20001","awayTeamId":"20008"},{"id":"361333","date":"2027-05-09","time":null,"homeTeamId":"20005","awayTeamId":"20052"},{"id":"361334","date":"2027-05-09","time":null,"homeTeamId":"31514","awayTeamId":"20079"},{"id":"361335","date":"2027-05-09","time":null,"homeTeamId":"62194","awayTeamId":"20385"},{"id":"361336","date":"2027-05-09","time":null,"homeTeamId":"20013","awayTeamId":"20018"},{"id":"361337","date":"2027-05-09","time":null,"homeTeamId":"61590","awayTeamId":"59849"},{"id":"361338","date":"2027-05-09","time":null,"homeTeamId":"61377","awayTeamId":"20016"},{"id":"361339","date":"2027-05-09","time":null,"homeTeamId":"63238","awayTeamId":"20027"}]},{"number":15,"matches":[{"id":"361310","date":"2027-05-16","time":null,"homeTeamId":"20016","awayTeamId":"31514"},{"id":"361311","date":"2027-05-16","time":null,"homeTeamId":"60646","awayTeamId":"61377"},{"id":"361312","date":"2027-05-16","time":null,"homeTeamId":"20002","awayTeamId":"20005"},{"id":"361313","date":"2027-05-16","time":null,"homeTeamId":"20008","awayTeamId":"20007"},{"id":"361314","date":"2027-05-16","time":null,"homeTeamId":"20385","awayTeamId":"20001"},{"id":"361315","date":"2027-05-16","time":null,"homeTeamId":"59849","awayTeamId":"63238"},{"id":"361316","date":"2027-05-16","time":null,"homeTeamId":"20027","awayTeamId":"61590"},{"id":"361317","date":"2027-05-16","time":null,"homeTeamId":"20052","awayTeamId":"62194"},{"id":"361318","date":"2027-05-16","time":null,"homeTeamId":"20018","awayTeamId":"20014"},{"id":"361319","date":"2027-05-16","time":null,"homeTeamId":"20079","awayTeamId":"20013"}]},{"number":16,"matches":[{"id":"361300","date":"2027-05-23","time":null,"homeTeamId":"20014","awayTeamId":"20002"},{"id":"361301","date":"2027-05-23","time":null,"homeTeamId":"20007","awayTeamId":"20079"},{"id":"361302","date":"2027-05-23","time":null,"homeTeamId":"20001","awayTeamId":"59849"},{"id":"361303","date":"2027-05-23","time":null,"homeTeamId":"20008","awayTeamId":"20027"},{"id":"361304","date":"2027-05-23","time":null,"homeTeamId":"20385","awayTeamId":"60646"},{"id":"361305","date":"2027-05-23","time":null,"homeTeamId":"62194","awayTeamId":"20005"},{"id":"361306","date":"2027-05-23","time":null,"homeTeamId":"20013","awayTeamId":"31514"},{"id":"361307","date":"2027-05-23","time":null,"homeTeamId":"61590","awayTeamId":"20016"},{"id":"361308","date":"2027-05-23","time":null,"homeTeamId":"61377","awayTeamId":"20052"},{"id":"361309","date":"2027-05-23","time":null,"homeTeamId":"63238","awayTeamId":"20018"}]},{"number":17,"matches":[{"id":"361280","date":"2027-05-30","time":null,"homeTeamId":"20016","awayTeamId":"20007"},{"id":"361281","date":"2027-05-30","time":null,"homeTeamId":"60646","awayTeamId":"63238"},{"id":"361282","date":"2027-05-30","time":null,"homeTeamId":"20002","awayTeamId":"20013"},{"id":"361283","date":"2027-05-30","time":null,"homeTeamId":"20005","awayTeamId":"20014"},{"id":"361284","date":"2027-05-30","time":null,"homeTeamId":"31514","awayTeamId":"62194"},{"id":"361285","date":"2027-05-30","time":null,"homeTeamId":"59849","awayTeamId":"20008"},{"id":"361286","date":"2027-05-30","time":null,"homeTeamId":"20027","awayTeamId":"61377"},{"id":"361287","date":"2027-05-30","time":null,"homeTeamId":"20052","awayTeamId":"20001"},{"id":"361288","date":"2027-05-30","time":null,"homeTeamId":"20018","awayTeamId":"61590"},{"id":"361289","date":"2027-05-30","time":null,"homeTeamId":"20079","awayTeamId":"20385"}]},{"number":18,"matches":[{"id":"361270","date":"2027-06-06","time":null,"homeTeamId":"20016","awayTeamId":"20005"},{"id":"361271","date":"2027-06-06","time":null,"homeTeamId":"20007","awayTeamId":"20014"},{"id":"361272","date":"2027-06-06","time":null,"homeTeamId":"20001","awayTeamId":"20018"},{"id":"361273","date":"2027-06-06","time":null,"homeTeamId":"20008","awayTeamId":"20079"},{"id":"361274","date":"2027-06-06","time":null,"homeTeamId":"20385","awayTeamId":"20052"},{"id":"361275","date":"2027-06-06","time":null,"homeTeamId":"59849","awayTeamId":"31514"},{"id":"361276","date":"2027-06-06","time":null,"homeTeamId":"20027","awayTeamId":"60646"},{"id":"361277","date":"2027-06-06","time":null,"homeTeamId":"61590","awayTeamId":"20002"},{"id":"361278","date":"2027-06-06","time":null,"homeTeamId":"61377","awayTeamId":"20013"},{"id":"361279","date":"2027-06-06","time":null,"homeTeamId":"63238","awayTeamId":"62194"}]},{"number":19,"matches":[{"id":"361250","date":"2027-06-16","time":null,"homeTeamId":"20014","awayTeamId":"61590"},{"id":"361251","date":"2027-06-16","time":null,"homeTeamId":"60646","awayTeamId":"20008"},{"id":"361252","date":"2027-06-16","time":null,"homeTeamId":"20002","awayTeamId":"61377"},{"id":"361253","date":"2027-06-16","time":null,"homeTeamId":"20005","awayTeamId":"63238"},{"id":"361254","date":"2027-06-16","time":null,"homeTeamId":"31514","awayTeamId":"20027"},{"id":"361255","date":"2027-06-16","time":null,"homeTeamId":"62194","awayTeamId":"20016"},{"id":"361256","date":"2027-06-16","time":null,"homeTeamId":"20013","awayTeamId":"20001"},{"id":"361257","date":"2027-06-16","time":null,"homeTeamId":"20052","awayTeamId":"20007"},{"id":"361258","date":"2027-06-16","time":null,"homeTeamId":"20018","awayTeamId":"20385"},{"id":"361259","date":"2027-06-16","time":null,"homeTeamId":"20079","awayTeamId":"59849"}]},{"number":20,"matches":[{"id":"361240","date":"2027-07-28","time":null,"homeTeamId":"20016","awayTeamId":"20079"},{"id":"361241","date":"2027-07-28","time":null,"homeTeamId":"20007","awayTeamId":"20013"},{"id":"361242","date":"2027-07-28","time":null,"homeTeamId":"20001","awayTeamId":"60646"},{"id":"361243","date":"2027-07-28","time":null,"homeTeamId":"20008","awayTeamId":"20052"},{"id":"361244","date":"2027-07-28","time":null,"homeTeamId":"20385","awayTeamId":"20014"},{"id":"361245","date":"2027-07-28","time":null,"homeTeamId":"59849","awayTeamId":"20018"},{"id":"361246","date":"2027-07-28","time":null,"homeTeamId":"20027","awayTeamId":"62194"},{"id":"361247","date":"2027-07-28","time":null,"homeTeamId":"61590","awayTeamId":"31514"},{"id":"361248","date":"2027-07-28","time":null,"homeTeamId":"61377","awayTeamId":"20005"},{"id":"361249","date":"2027-07-28","time":null,"homeTeamId":"63238","awayTeamId":"20002"}]},{"number":21,"matches":[{"id":"361220","date":"2027-08-01","time":null,"homeTeamId":"20014","awayTeamId":"20001"},{"id":"361221","date":"2027-08-01","time":null,"homeTeamId":"60646","awayTeamId":"61590"},{"id":"361222","date":"2027-08-01","time":null,"homeTeamId":"20002","awayTeamId":"59849"},{"id":"361223","date":"2027-08-01","time":null,"homeTeamId":"20005","awayTeamId":"20027"},{"id":"361224","date":"2027-08-01","time":null,"homeTeamId":"31514","awayTeamId":"61377"},{"id":"361225","date":"2027-08-01","time":null,"homeTeamId":"62194","awayTeamId":"20008"},{"id":"361226","date":"2027-08-01","time":null,"homeTeamId":"20013","awayTeamId":"20385"},{"id":"361227","date":"2027-08-01","time":null,"homeTeamId":"20052","awayTeamId":"20016"},{"id":"361228","date":"2027-08-01","time":null,"homeTeamId":"20018","awayTeamId":"20007"},{"id":"361229","date":"2027-08-01","time":null,"homeTeamId":"20079","awayTeamId":"63238"}]},{"number":22,"matches":[{"id":"361210","date":"2027-08-04","time":null,"homeTeamId":"20016","awayTeamId":"20013"},{"id":"361211","date":"2027-08-04","time":null,"homeTeamId":"60646","awayTeamId":"20002"},{"id":"361212","date":"2027-08-04","time":null,"homeTeamId":"20001","awayTeamId":"62194"},{"id":"361213","date":"2027-08-04","time":null,"homeTeamId":"20008","awayTeamId":"31514"},{"id":"361214","date":"2027-08-04","time":null,"homeTeamId":"20385","awayTeamId":"20007"},{"id":"361215","date":"2027-08-04","time":null,"homeTeamId":"59849","awayTeamId":"20005"},{"id":"361216","date":"2027-08-04","time":null,"homeTeamId":"20027","awayTeamId":"20052"},{"id":"361217","date":"2027-08-04","time":null,"homeTeamId":"61590","awayTeamId":"63238"},{"id":"361218","date":"2027-08-04","time":null,"homeTeamId":"61377","awayTeamId":"20014"},{"id":"361219","date":"2027-08-04","time":null,"homeTeamId":"20079","awayTeamId":"20018"}]},{"number":23,"matches":[{"id":"361190","date":"2027-08-08","time":null,"homeTeamId":"20014","awayTeamId":"59849"},{"id":"361191","date":"2027-08-08","time":null,"homeTeamId":"20007","awayTeamId":"20001"},{"id":"361192","date":"2027-08-08","time":null,"homeTeamId":"20002","awayTeamId":"20027"},{"id":"361193","date":"2027-08-08","time":null,"homeTeamId":"20005","awayTeamId":"20385"},{"id":"361194","date":"2027-08-08","time":null,"homeTeamId":"31514","awayTeamId":"60646"},{"id":"361195","date":"2027-08-08","time":null,"homeTeamId":"62194","awayTeamId":"61377"},{"id":"361196","date":"2027-08-08","time":null,"homeTeamId":"20013","awayTeamId":"61590"},{"id":"361197","date":"2027-08-08","time":null,"homeTeamId":"20052","awayTeamId":"20079"},{"id":"361198","date":"2027-08-08","time":null,"homeTeamId":"20018","awayTeamId":"20008"},{"id":"361199","date":"2027-08-08","time":null,"homeTeamId":"63238","awayTeamId":"20016"}]},{"number":24,"matches":[{"id":"361180","date":"2027-08-15","time":null,"homeTeamId":"20016","awayTeamId":"60646"},{"id":"361181","date":"2027-08-15","time":null,"homeTeamId":"20007","awayTeamId":"31514"},{"id":"361182","date":"2027-08-15","time":null,"homeTeamId":"20001","awayTeamId":"20005"},{"id":"361183","date":"2027-08-15","time":null,"homeTeamId":"20008","awayTeamId":"63238"},{"id":"361184","date":"2027-08-15","time":null,"homeTeamId":"20385","awayTeamId":"20002"},{"id":"361185","date":"2027-08-15","time":null,"homeTeamId":"59849","awayTeamId":"62194"},{"id":"361186","date":"2027-08-15","time":null,"homeTeamId":"20013","awayTeamId":"20014"},{"id":"361187","date":"2027-08-15","time":null,"homeTeamId":"61590","awayTeamId":"20052"},{"id":"361188","date":"2027-08-15","time":null,"homeTeamId":"20018","awayTeamId":"61377"},{"id":"361189","date":"2027-08-15","time":null,"homeTeamId":"20079","awayTeamId":"20027"}]},{"number":25,"matches":[{"id":"361164","date":"2027-08-25","time":null,"homeTeamId":"20014","awayTeamId":"20052"},{"id":"361166","date":"2027-08-25","time":null,"homeTeamId":"60646","awayTeamId":"20079"},{"id":"361168","date":"2027-08-25","time":null,"homeTeamId":"20002","awayTeamId":"20008"},{"id":"361171","date":"2027-08-25","time":null,"homeTeamId":"20005","awayTeamId":"20018"},{"id":"361173","date":"2027-08-25","time":null,"homeTeamId":"31514","awayTeamId":"20001"},{"id":"361175","date":"2027-08-25","time":null,"homeTeamId":"62194","awayTeamId":"20013"},{"id":"361176","date":"2027-08-25","time":null,"homeTeamId":"20027","awayTeamId":"20016"},{"id":"361177","date":"2027-08-25","time":null,"homeTeamId":"61590","awayTeamId":"20007"},{"id":"361178","date":"2027-08-25","time":null,"homeTeamId":"61377","awayTeamId":"59849"},{"id":"361179","date":"2027-08-25","time":null,"homeTeamId":"63238","awayTeamId":"20385"}]},{"number":26,"matches":[{"id":"361150","date":"2027-09-01","time":null,"homeTeamId":"20016","awayTeamId":"20002"},{"id":"361151","date":"2027-09-01","time":null,"homeTeamId":"20007","awayTeamId":"62194"},{"id":"361152","date":"2027-09-01","time":null,"homeTeamId":"20001","awayTeamId":"63238"},{"id":"361153","date":"2027-09-01","time":null,"homeTeamId":"20008","awayTeamId":"61377"},{"id":"361154","date":"2027-09-01","time":null,"homeTeamId":"20385","awayTeamId":"61590"},{"id":"361155","date":"2027-09-01","time":null,"homeTeamId":"59849","awayTeamId":"20027"},{"id":"361156","date":"2027-09-01","time":null,"homeTeamId":"20013","awayTeamId":"20005"},{"id":"361157","date":"2027-09-01","time":null,"homeTeamId":"20052","awayTeamId":"60646"},{"id":"361158","date":"2027-09-01","time":null,"homeTeamId":"20018","awayTeamId":"31514"},{"id":"361159","date":"2027-09-01","time":null,"homeTeamId":"20079","awayTeamId":"20014"}]},{"number":27,"matches":[{"id":"361140","date":"2027-09-05","time":null,"homeTeamId":"20016","awayTeamId":"20008"},{"id":"361141","date":"2027-09-05","time":null,"homeTeamId":"60646","awayTeamId":"59849"},{"id":"361142","date":"2027-09-05","time":null,"homeTeamId":"20002","awayTeamId":"20079"},{"id":"361143","date":"2027-09-05","time":null,"homeTeamId":"20005","awayTeamId":"20007"},{"id":"361144","date":"2027-09-05","time":null,"homeTeamId":"31514","awayTeamId":"20052"},{"id":"361145","date":"2027-09-05","time":null,"homeTeamId":"62194","awayTeamId":"20014"},{"id":"361146","date":"2027-09-05","time":null,"homeTeamId":"20027","awayTeamId":"20018"},{"id":"361147","date":"2027-09-05","time":null,"homeTeamId":"61590","awayTeamId":"20001"},{"id":"361148","date":"2027-09-05","time":null,"homeTeamId":"61377","awayTeamId":"20385"},{"id":"361149","date":"2027-09-05","time":null,"homeTeamId":"63238","awayTeamId":"20013"}]},{"number":28,"matches":[{"id":"361120","date":"2027-09-12","time":null,"homeTeamId":"20014","awayTeamId":"20027"},{"id":"361121","date":"2027-09-12","time":null,"homeTeamId":"20007","awayTeamId":"63238"},{"id":"361122","date":"2027-09-12","time":null,"homeTeamId":"20001","awayTeamId":"61377"},{"id":"361123","date":"2027-09-12","time":null,"homeTeamId":"20005","awayTeamId":"20008"},{"id":"361124","date":"2027-09-12","time":null,"homeTeamId":"20385","awayTeamId":"31514"},{"id":"361125","date":"2027-09-12","time":null,"homeTeamId":"59849","awayTeamId":"20016"},{"id":"361126","date":"2027-09-12","time":null,"homeTeamId":"20013","awayTeamId":"60646"},{"id":"361127","date":"2027-09-12","time":null,"homeTeamId":"20052","awayTeamId":"20002"},{"id":"361128","date":"2027-09-12","time":null,"homeTeamId":"20018","awayTeamId":"62194"},{"id":"361129","date":"2027-09-12","time":null,"homeTeamId":"20079","awayTeamId":"61590"}]},{"number":29,"matches":[{"id":"361110","date":"2027-09-19","time":null,"homeTeamId":"20016","awayTeamId":"20014"},{"id":"361111","date":"2027-09-19","time":null,"homeTeamId":"60646","awayTeamId":"20018"},{"id":"361112","date":"2027-09-19","time":null,"homeTeamId":"20001","awayTeamId":"20002"},{"id":"361113","date":"2027-09-19","time":null,"homeTeamId":"20008","awayTeamId":"20013"},{"id":"361114","date":"2027-09-19","time":null,"homeTeamId":"31514","awayTeamId":"20005"},{"id":"361115","date":"2027-09-19","time":null,"homeTeamId":"59849","awayTeamId":"20385"},{"id":"361116","date":"2027-09-19","time":null,"homeTeamId":"20027","awayTeamId":"20007"},{"id":"361117","date":"2027-09-19","time":null,"homeTeamId":"61590","awayTeamId":"62194"},{"id":"361118","date":"2027-09-19","time":null,"homeTeamId":"61377","awayTeamId":"20079"},{"id":"361119","date":"2027-09-19","time":null,"homeTeamId":"63238","awayTeamId":"20052"}]},{"number":30,"matches":[{"id":"361090","date":"2027-10-06","time":null,"homeTeamId":"20014","awayTeamId":"63238"},{"id":"361091","date":"2027-10-06","time":null,"homeTeamId":"20007","awayTeamId":"61377"},{"id":"361092","date":"2027-10-06","time":null,"homeTeamId":"20002","awayTeamId":"31514"},{"id":"361093","date":"2027-10-06","time":null,"homeTeamId":"20005","awayTeamId":"61590"},{"id":"361094","date":"2027-10-06","time":null,"homeTeamId":"20385","awayTeamId":"20008"},{"id":"361095","date":"2027-10-06","time":null,"homeTeamId":"62194","awayTeamId":"60646"},{"id":"361096","date":"2027-10-06","time":null,"homeTeamId":"20013","awayTeamId":"20027"},{"id":"361097","date":"2027-10-06","time":null,"homeTeamId":"20052","awayTeamId":"59849"},{"id":"361098","date":"2027-10-06","time":null,"homeTeamId":"20018","awayTeamId":"20016"},{"id":"361099","date":"2027-10-06","time":null,"homeTeamId":"20079","awayTeamId":"20001"}]},{"number":31,"matches":[{"id":"361080","date":"2027-10-10","time":null,"homeTeamId":"20016","awayTeamId":"20385"},{"id":"361081","date":"2027-10-10","time":null,"homeTeamId":"60646","awayTeamId":"20005"},{"id":"361082","date":"2027-10-10","time":null,"homeTeamId":"20002","awayTeamId":"20018"},{"id":"361083","date":"2027-10-10","time":null,"homeTeamId":"20008","awayTeamId":"20014"},{"id":"361084","date":"2027-10-10","time":null,"homeTeamId":"31514","awayTeamId":"63238"},{"id":"361085","date":"2027-10-10","time":null,"homeTeamId":"59849","awayTeamId":"20007"},{"id":"361086","date":"2027-10-10","time":null,"homeTeamId":"20027","awayTeamId":"20001"},{"id":"361087","date":"2027-10-10","time":null,"homeTeamId":"20052","awayTeamId":"20013"},{"id":"361088","date":"2027-10-10","time":null,"homeTeamId":"61377","awayTeamId":"61590"},{"id":"361089","date":"2027-10-10","time":null,"homeTeamId":"20079","awayTeamId":"62194"}]},{"number":32,"matches":[{"id":"361060","date":"2027-10-17","time":null,"homeTeamId":"20014","awayTeamId":"31514"},{"id":"361061","date":"2027-10-17","time":null,"homeTeamId":"20007","awayTeamId":"60646"},{"id":"361062","date":"2027-10-17","time":null,"homeTeamId":"20001","awayTeamId":"20016"},{"id":"361063","date":"2027-10-17","time":null,"homeTeamId":"20005","awayTeamId":"20079"},{"id":"361064","date":"2027-10-17","time":null,"homeTeamId":"20385","awayTeamId":"20027"},{"id":"361065","date":"2027-10-17","time":null,"homeTeamId":"62194","awayTeamId":"20002"},{"id":"361066","date":"2027-10-17","time":null,"homeTeamId":"20013","awayTeamId":"59849"},{"id":"361067","date":"2027-10-17","time":null,"homeTeamId":"61590","awayTeamId":"20008"},{"id":"361068","date":"2027-10-17","time":null,"homeTeamId":"20018","awayTeamId":"20052"},{"id":"361069","date":"2027-10-17","time":null,"homeTeamId":"63238","awayTeamId":"61377"}]},{"number":33,"matches":[{"id":"361050","date":"2027-10-24","time":null,"homeTeamId":"20016","awayTeamId":"61377"},{"id":"361051","date":"2027-10-24","time":null,"homeTeamId":"60646","awayTeamId":"20014"},{"id":"361052","date":"2027-10-24","time":null,"homeTeamId":"20002","awayTeamId":"20007"},{"id":"361053","date":"2027-10-24","time":null,"homeTeamId":"20008","awayTeamId":"20001"},{"id":"361054","date":"2027-10-24","time":null,"homeTeamId":"20385","awayTeamId":"62194"},{"id":"361055","date":"2027-10-24","time":null,"homeTeamId":"59849","awayTeamId":"61590"},{"id":"361056","date":"2027-10-24","time":null,"homeTeamId":"20027","awayTeamId":"63238"},{"id":"361057","date":"2027-10-24","time":null,"homeTeamId":"20052","awayTeamId":"20005"},{"id":"361058","date":"2027-10-24","time":null,"homeTeamId":"20018","awayTeamId":"20013"},{"id":"361059","date":"2027-10-24","time":null,"homeTeamId":"20079","awayTeamId":"31514"}]},{"number":34,"matches":[{"id":"361030","date":"2027-10-27","time":null,"homeTeamId":"20014","awayTeamId":"20018"},{"id":"361031","date":"2027-10-27","time":null,"homeTeamId":"20007","awayTeamId":"20008"},{"id":"361032","date":"2027-10-27","time":null,"homeTeamId":"20001","awayTeamId":"20385"},{"id":"361033","date":"2027-10-27","time":null,"homeTeamId":"20005","awayTeamId":"20002"},{"id":"361034","date":"2027-10-27","time":null,"homeTeamId":"31514","awayTeamId":"20016"},{"id":"361035","date":"2027-10-27","time":null,"homeTeamId":"62194","awayTeamId":"20052"},{"id":"361036","date":"2027-10-27","time":null,"homeTeamId":"20013","awayTeamId":"20079"},{"id":"361037","date":"2027-10-27","time":null,"homeTeamId":"61590","awayTeamId":"20027"},{"id":"361038","date":"2027-10-27","time":null,"homeTeamId":"61377","awayTeamId":"60646"},{"id":"361039","date":"2027-10-27","time":null,"homeTeamId":"63238","awayTeamId":"59849"}]},{"number":35,"matches":[{"id":"361020","date":"2027-11-03","time":null,"homeTeamId":"20016","awayTeamId":"61590"},{"id":"361021","date":"2027-11-03","time":null,"homeTeamId":"60646","awayTeamId":"20385"},{"id":"361022","date":"2027-11-03","time":null,"homeTeamId":"20002","awayTeamId":"20014"},{"id":"361023","date":"2027-11-03","time":null,"homeTeamId":"20005","awayTeamId":"62194"},{"id":"361024","date":"2027-11-03","time":null,"homeTeamId":"31514","awayTeamId":"20013"},{"id":"361025","date":"2027-11-03","time":null,"homeTeamId":"59849","awayTeamId":"20001"},{"id":"361026","date":"2027-11-03","time":null,"homeTeamId":"20027","awayTeamId":"20008"},{"id":"361027","date":"2027-11-03","time":null,"homeTeamId":"20052","awayTeamId":"61377"},{"id":"361028","date":"2027-11-03","time":null,"homeTeamId":"20018","awayTeamId":"63238"},{"id":"361029","date":"2027-11-03","time":null,"homeTeamId":"20079","awayTeamId":"20007"}]},{"number":36,"matches":[{"id":"361010","date":"2027-11-21","time":null,"homeTeamId":"20014","awayTeamId":"20005"},{"id":"361011","date":"2027-11-21","time":null,"homeTeamId":"20007","awayTeamId":"20016"},{"id":"361012","date":"2027-11-21","time":null,"homeTeamId":"20001","awayTeamId":"20052"},{"id":"361013","date":"2027-11-21","time":null,"homeTeamId":"20008","awayTeamId":"59849"},{"id":"361014","date":"2027-11-21","time":null,"homeTeamId":"20385","awayTeamId":"20079"},{"id":"361015","date":"2027-11-21","time":null,"homeTeamId":"62194","awayTeamId":"31514"},{"id":"361016","date":"2027-11-21","time":null,"homeTeamId":"20013","awayTeamId":"20002"},{"id":"361017","date":"2027-11-21","time":null,"homeTeamId":"61590","awayTeamId":"20018"},{"id":"361018","date":"2027-11-21","time":null,"homeTeamId":"61377","awayTeamId":"20027"},{"id":"361019","date":"2027-11-21","time":null,"homeTeamId":"63238","awayTeamId":"60646"}]},{"number":37,"matches":[{"id":"360990","date":"2027-11-28","time":null,"homeTeamId":"20014","awayTeamId":"20007"},{"id":"360991","date":"2027-11-28","time":null,"homeTeamId":"60646","awayTeamId":"20027"},{"id":"360992","date":"2027-11-28","time":null,"homeTeamId":"20002","awayTeamId":"61590"},{"id":"360993","date":"2027-11-28","time":null,"homeTeamId":"20005","awayTeamId":"20016"},{"id":"360994","date":"2027-11-28","time":null,"homeTeamId":"31514","awayTeamId":"59849"},{"id":"360995","date":"2027-11-28","time":null,"homeTeamId":"62194","awayTeamId":"63238"},{"id":"360996","date":"2027-11-28","time":null,"homeTeamId":"20013","awayTeamId":"61377"},{"id":"360997","date":"2027-11-28","time":null,"homeTeamId":"20052","awayTeamId":"20385"},{"id":"360998","date":"2027-11-28","time":null,"homeTeamId":"20018","awayTeamId":"20001"},{"id":"360999","date":"2027-11-28","time":null,"homeTeamId":"20079","awayTeamId":"20008"}]},{"number":38,"matches":[{"id":"360980","date":"2027-12-01","time":null,"homeTeamId":"20016","awayTeamId":"62194"},{"id":"360981","date":"2027-12-01","time":null,"homeTeamId":"20007","awayTeamId":"20052"},{"id":"360982","date":"2027-12-01","time":null,"homeTeamId":"20001","awayTeamId":"20013"},{"id":"360983","date":"2027-12-01","time":null,"homeTeamId":"20008","awayTeamId":"60646"},{"id":"360984","date":"2027-12-01","time":null,"homeTeamId":"20385","awayTeamId":"20018"},{"id":"360985","date":"2027-12-01","time":null,"homeTeamId":"59849","awayTeamId":"20079"},{"id":"360986","date":"2027-12-01","time":null,"homeTeamId":"20027","awayTeamId":"31514"},{"id":"360987","date":"2027-12-01","time":null,"homeTeamId":"61590","awayTeamId":"20014"},{"id":"360988","date":"2027-12-01","time":null,"homeTeamId":"61377","awayTeamId":"20002"},{"id":"360989","date":"2027-12-01","time":null,"homeTeamId":"63238","awayTeamId":"20005"}]}]}</script>
+      </div>
+      <aside class="simulator-table-panel standings-wrap" id="classificacao-simulada" tabindex="-1" aria-label="Classificação simulada">
+        <div class="simulator-panel-heading"><div><strong>Classificação</strong><a class="simulation-jump" href="simulador/#jogos-simulados">Voltar aos jogos ↑</a></div><button type="button" data-clear-simulation>Limpar</button></div>
+        <div class="simulator-table" tabindex="0" role="table" aria-label="Classificação simulada" aria-colcount="10" aria-rowcount="21">
+          <div class="simulator-table-head" role="row"><span role="columnheader">#</span><span role="columnheader">Clube</span><span role="columnheader">PTS</span><span role="columnheader">J</span><span role="columnheader">V</span><span role="columnheader">E</span><span role="columnheader">D</span><span role="columnheader">GP</span><span role="columnheader">GC</span><span role="columnheader">SG</span></div>
+          <div role="rowgroup" data-simulator-table-body><div class="simulator-standing-row zone-libertadores" role="row" data-standing-row data-team-id="20052" data-team-name="Athletico Paranaense" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">1</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20052-d0d7021af895.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Athletico Paranaense"><span class="team-name-full">Athletico Paranaense</span><span class="team-name-abbreviation" aria-hidden="true">CAP</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-libertadores" role="row" data-standing-row data-team-id="62194" data-team-name="Atlético Mineiro" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">2</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/62194-cbdcd5a2fe27.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Atlético Mineiro"><span class="team-name-full">Atlético Mineiro</span><span class="team-name-abbreviation" aria-hidden="true">CAM</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-libertadores" role="row" data-standing-row data-team-id="61377" data-team-name="Bahia" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">3</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/61377-fd662daeaa4b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Bahia"><span class="team-name-full">Bahia</span><span class="team-name-abbreviation" aria-hidden="true">BAH</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-libertadores" role="row" data-standing-row data-team-id="20007" data-team-name="Red Bull Bragantino" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">4</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20007-ffec50c3274a.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Red Bull Bragantino"><span class="team-name-full">Red Bull Bragantino</span><span class="team-name-abbreviation" aria-hidden="true">RBB</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-pre-libertadores" role="row" data-standing-row data-team-id="20001" data-team-name="Corinthians" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">5</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20001-99bb55e08a4d.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Corinthians"><span class="team-name-full">Corinthians</span><span class="team-name-abbreviation" aria-hidden="true">COR</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-sulamericana" role="row" data-standing-row data-team-id="61590" data-team-name="Coritiba SAF" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">6</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/61590-4cb95ebdcf26.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Coritiba SAF"><span class="team-name-full">Coritiba SAF</span><span class="team-name-abbreviation" aria-hidden="true">CFC</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-sulamericana" role="row" data-standing-row data-team-id="59849" data-team-name="Cruzeiro" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">7</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/59849-c188d6ba44a0.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Cruzeiro"><span class="team-name-full">Cruzeiro</span><span class="team-name-abbreviation" aria-hidden="true">CRU</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-sulamericana" role="row" data-standing-row data-team-id="20016" data-team-name="Flamengo" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">8</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20016-d73606c55f6b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Flamengo"><span class="team-name-full">Flamengo</span><span class="team-name-abbreviation" aria-hidden="true">FLA</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-sulamericana" role="row" data-standing-row data-team-id="20014" data-team-name="Fluminense" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">9</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20014-47dc24297536.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Fluminense"><span class="team-name-full">Fluminense</span><span class="team-name-abbreviation" aria-hidden="true">FLU</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-sulamericana" role="row" data-standing-row data-team-id="63238" data-team-name="Fortaleza SAF" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">10</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/63238-da99dd316855.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Fortaleza SAF"><span class="team-name-full">Fortaleza SAF</span><span class="team-name-abbreviation" aria-hidden="true">FOR</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-sulamericana" role="row" data-standing-row data-team-id="20013" data-team-name="Grêmio" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">11</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20013-bb89417d7aed.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Grêmio"><span class="team-name-full">Grêmio</span><span class="team-name-abbreviation" aria-hidden="true">GRE</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-neutral" role="row" data-standing-row data-team-id="20027" data-team-name="Juventude" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">12</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20027-979e81db68b3.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Juventude"><span class="team-name-full">Juventude</span><span class="team-name-abbreviation" aria-hidden="true">JUV</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-neutral" role="row" data-standing-row data-team-id="20385" data-team-name="Mirassol" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">13</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20385-b62077f0847b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Mirassol"><span class="team-name-full">Mirassol</span><span class="team-name-abbreviation" aria-hidden="true">MIR</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-neutral" role="row" data-standing-row data-team-id="31514" data-team-name="Gremio Novorizontino - Saf" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">14</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/31514-0dbf82e9f513.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Gremio Novorizontino - Saf"><span class="team-name-full">Gremio Novorizontino - Saf</span><span class="team-name-abbreviation" aria-hidden="true">NOV</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-neutral" role="row" data-standing-row data-team-id="20002" data-team-name="Palmeiras" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">15</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20002-9146750a6ea1.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Palmeiras"><span class="team-name-full">Palmeiras</span><span class="team-name-abbreviation" aria-hidden="true">PAL</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-neutral" role="row" data-standing-row data-team-id="20008" data-team-name="Santos FC" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">16</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20008-cc0d819fe914.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Santos FC"><span class="team-name-full">Santos FC</span><span class="team-name-abbreviation" aria-hidden="true">SAN</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-relegation" role="row" data-standing-row data-team-id="20005" data-team-name="São Paulo" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">17</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20005-7105c0a2548d.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="São Paulo"><span class="team-name-full">São Paulo</span><span class="team-name-abbreviation" aria-hidden="true">SAO</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-relegation" role="row" data-standing-row data-team-id="60646" data-team-name="Vasco da Gama Saf" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">18</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/60646-9d8dd956a14a.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Vasco da Gama Saf"><span class="team-name-full">Vasco da Gama Saf</span><span class="team-name-abbreviation" aria-hidden="true">VAS</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-relegation" role="row" data-standing-row data-team-id="20079" data-team-name="Vila Nova" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">19</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20079-3073ba7942ac.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Vila Nova"><span class="team-name-full">Vila Nova</span><span class="team-name-abbreviation" aria-hidden="true">VIL</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div><div class="simulator-standing-row zone-relegation" role="row" data-standing-row data-team-id="20018" data-team-name="Vitória" data-points="0" data-played="0" data-wins="0" data-draws="0" data-losses="0" data-goals-for="0" data-goals-against="0" data-goal-difference="0" data-yellow-cards="null" data-red-cards="null">
+    <span class="simulator-position" role="cell" data-field="position">20</span>
+    <span class="simulator-club" role="cell"><img class="simulator-team-badge team-crest" src="media/crests/20018-ebb769819b7b.png" alt="" width="48" height="48" loading="lazy" decoding="async" aria-hidden="true" /><strong title="Vitória"><span class="team-name-full">Vitória</span><span class="team-name-abbreviation" aria-hidden="true">VIT</span></strong></span>
+    <strong role="cell" data-field="points">0</strong>
+    <span role="cell" data-field="played">0</span>
+    <span role="cell" data-field="wins">0</span>
+    <span role="cell" data-field="draws">0</span>
+    <span role="cell" data-field="losses">0</span>
+    <span role="cell" data-field="goalsFor">0</span>
+    <span role="cell" data-field="goalsAgainst">0</span>
+    <span role="cell" data-field="goalDifference">0</span>
+  </div></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+        </main>
+        <footer class="site-footer"><div class="shell footer-inner"><a class="footer-brand" href="./"><img src="assets/favicon.svg?v=ccebcc66196c" alt="" width="30" height="30" aria-hidden="true" /><strong>Info Brasileirão</strong></a><small class="site-build">Gerado em <time datetime="2026-12-22T14:03:00.902Z">22/12/2026 às 11:03:00</time> · Brasília</small><a href="simulador/#conteudo-principal">Voltar ao topo ↑</a></div><nav class="shell footer-links" aria-label="Links rápidos"><a href="serie-a/">Classificação</a><a href="rodadas/1/">Rodadas</a><a href="simulador/">Simulador</a><a href="artilharia/">Artilharia</a><a href="serie-b/">Série B</a><a href="historico/">Histórico Geral</a></nav></footer>
+      </div>
+    </div>
+    <script type="module" fetchpriority="low" src="assets/simulator.js?v=525401d1f746"></script>
+  </body>
+</html>
