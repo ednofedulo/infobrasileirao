@@ -3,6 +3,7 @@ User-agent: *
 Allow: /
 Disallow: /data/
 Disallow: /serie-b/data/
+Disallow: /2027/data/
 Disallow: /2025/data/
 Disallow: /2025/serie-b/data/
 Disallow: /2024/data/
